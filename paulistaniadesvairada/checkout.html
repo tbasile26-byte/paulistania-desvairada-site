@@ -380,6 +380,7 @@ document.getElementById("confirmReview").addEventListener("click", async ()=>{
    btn.disabled = false; btn.textContent = original; return;
  }
  document.getElementById("pixAmount").textContent = pendingTotal ? moeda(pendingTotal) : "consulte o valor acima";
+ if(window.gtag) gtag("event","pedido_registrado",{tipo:"reserva_experiencia",experiencia:dados.experiencia,data_evento:dados.data,quantidade:quantidade,value:Number(pendingTotal)||0,currency:"BRL"});
  document.getElementById("reviewStep").classList.remove("active");
  const paymentStep = document.getElementById("paymentStep");
  paymentStep.classList.add("active");
@@ -394,6 +395,7 @@ document.getElementById("choosePix").addEventListener("click", ()=>{
   paymentChoices.style.display="none";
   pixPayment.style.display="block";
   cardPayment.style.display="none";
+  if(window.gtag) gtag("event","escolha_pagamento",{metodo:"pix",tipo:"reserva_experiencia",experiencia:dados.experiencia});
 
   fetch(APPS_SCRIPT_URL,{
     method:"POST",
@@ -455,6 +457,7 @@ document.getElementById("cardPayBtn").addEventListener("click", async ()=>{
   try{
     const url = await pedirLinkCielo(checkoutRef);
     status.textContent = "Pagamento pronto. Abrindo a Cielo...";
+    if(window.gtag) gtag("event","escolha_pagamento",{metodo:"cartao",tipo:"reserva_experiencia",experiencia:dados.experiencia});
     window.location.assign(url);
   }catch(err){
     console.error(err);

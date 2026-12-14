@@ -91,6 +91,7 @@ qs('#enviar').onclick=async function(){
     if(!retorno.ok)throw new Error(retorno.erro||'Falha ao registrar');
     status.innerHTML='<b>Reserva enviada.</b> Seu pedido foi registrado. Entraremos em contato somente se houver alguma questão com a disponibilidade.';
     botao.textContent='Reserva enviada';
+    if(window.gtag)gtag('event','pedido_registrado',{tipo:'reserva_almoco',data_evento:dados.data_reserva,pessoas:Number(dados.pessoas)||undefined});
   }catch(erro){
     console.error(erro);status.innerHTML='Não conseguimos registrar a reserva agora. Por favor, envie pelo <a href="https://wa.me/5511971799889" target="_blank"><b>WhatsApp</b></a>.';botao.disabled=false;
   }

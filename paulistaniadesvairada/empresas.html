@@ -100,6 +100,7 @@ footer{padding:38px 0;background:#15120f;color:#eee;font:700 11px Arial,sans-ser
         body:JSON.stringify(payload)
       });
       status.textContent = 'Recebemos suas informações. Vamos analisar o encontro e entraremos em contato para pensar a proposta.';
+      if(window.gtag) gtag('event','pedido_registrado',{tipo:'proposta_empresa'});
       form.reset();
     } catch(err) {
       console.error(err);

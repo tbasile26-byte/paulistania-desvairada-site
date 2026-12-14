@@ -26,5 +26,102 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/agenda.html",
+      "destination": "/paulistaniadesvairada/agenda.html",
+      "permanent": true
+    },
+    {
+      "source": "/aprender-comendo-sabores-das-ruas.html",
+      "destination": "/paulistaniadesvairada/aprender-comendo-sabores-das-ruas.html",
+      "permanent": true
+    },
+    {
+      "source": "/checkout.html",
+      "destination": "/paulistaniadesvairada/checkout.html",
+      "permanent": true
+    },
+    {
+      "source": "/cinegastronomia-requiem.html",
+      "destination": "/paulistaniadesvairada/cinegastronomia-requiem.html",
+      "permanent": true
+    },
+    {
+      "source": "/contato.html",
+      "destination": "/paulistaniadesvairada/contato.html",
+      "permanent": true
+    },
+    {
+      "source": "/cozinhando-juntos-biscoitos-de-natal-01-dezembro.html",
+      "destination": "/paulistaniadesvairada/cozinhando-juntos-biscoitos-de-natal-01-dezembro.html",
+      "permanent": true
+    },
+    {
+      "source": "/cozinhando-juntos-empanadas-24-novembro.html",
+      "destination": "/paulistaniadesvairada/cozinhando-juntos-empanadas-24-novembro.html",
+      "permanent": true
+    },
+    {
+      "source": "/cozinhando-juntos-massa-13-outubro.html",
+      "destination": "/paulistaniadesvairada/cozinhando-juntos-massa-13-outubro.html",
+      "permanent": true
+    },
+    {
+      "source": "/experiencias.html",
+      "destination": "/paulistaniadesvairada/experiencias.html",
+      "permanent": true
+    },
+    {
+      "source": "/na-midia.html",
+      "destination": "/paulistaniadesvairada/na-midia.html",
+      "permanent": true
+    },
+    {
+      "source": "/oficina-comestivel-meles-nativos-12-novembro.html",
+      "destination": "/paulistaniadesvairada/oficina-comestivel-meles-nativos-12-novembro.html",
+      "permanent": true
+    },
+    {
+      "source": "/perguntas-frequentes.html",
+      "destination": "/paulistaniadesvairada/perguntas-frequentes.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-de-compras.html",
+      "destination": "/paulistaniadesvairada/politica-de-compras.html",
+      "permanent": true
+    },
+    {
+      "source": "/sobre.html",
+      "destination": "/paulistaniadesvairada/sobre.html",
+      "permanent": true
+    },
+    {
+      "source": "/trilhos-e-temperos-27-setembro.html",
+      "destination": "/paulistaniadesvairada/trilhos-e-temperos-27-setembro.html",
+      "permanent": true
+    },
+    {
+      "source": "/tiodinho/menu-degustacao-V5.html",
+      "destination": "/tiodinho/menu-degustacao.html",
+      "permanent": true
+    },
+    {
+      "source": "/tiodinho/menu-degustacao-V6-hero.html",
+      "destination": "/tiodinho/menu-degustacao.html",
+      "permanent": true
+    },
+    {
+      "source": "/tiodinho/menu-degustacao-V7-hero-livreto-talheres.html",
+      "destination": "/tiodinho/menu-degustacao.html",
+      "permanent": true
+    },
+    {
+      "source": "/tiodinho/menu-degustacao-V8.html",
+      "destination": "/tiodinho/menu-degustacao.html",
+      "permanent": true
+    }
   ]
 }

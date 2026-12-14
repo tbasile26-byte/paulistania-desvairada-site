@@ -163,6 +163,13 @@ const dados = {
   valor: p.get("valor") || ""
 };
 const vendasPausadas = dados.experiencia.trim().toLowerCase() === "empanadas" && dados.data === "24/11/2026";
+// Experiência cuja data já passou (horário de Brasília): não aceita novas compras.
+const experienciaRealizada = (function(){
+  const m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(dados.data.trim());
+  if(!m) return false;
+  const hoje = new Date().toLocaleDateString("sv-SE", {timeZone:"America/Sao_Paulo"});
+  return (m[3] + "-" + m[2] + "-" + m[1]) < hoje;
+})();
 document.getElementById("sumCat").textContent = dados.categoria || "Experiência";
 document.getElementById("sumTitle").textContent = dados.experiencia || "Selecione uma experiência";
 document.getElementById("sumMeta").textContent = [dados.data, dados.bilhete, dados.valor ? "R$ "+dados.valor : ""].filter(Boolean).join(" · ") || "Os dados serão preenchidos automaticamente pelo botão de compra.";
@@ -174,6 +181,15 @@ if(vendasPausadas){
   avisoPausa.style.margin = "24px 0";
   avisoPausa.innerHTML = "<strong>Vendas temporariamente pausadas.</strong><br>No momento, não estamos aceitando novas reservas para a experiência Empanadas de 24 de novembro.";
   document.querySelector(".summarybox").after(avisoPausa);
+}
+if(experienciaRealizada && !vendasPausadas){
+  document.querySelector(".steps").style.display = "none";
+  document.getElementById("reservaForm").hidden = true;
+  const avisoRealizada = document.createElement("div");
+  avisoRealizada.className = "notice";
+  avisoRealizada.style.margin = "24px 0";
+  avisoRealizada.innerHTML = "<strong>Experiência realizada.</strong><br>Esta experiência já aconteceu e as vendas estão encerradas. <a href=\"agenda.html\">Veja as próximas experiências</a>.";
+  document.querySelector(".summarybox").after(avisoRealizada);
 }
 
 let pendingForm = null;
@@ -223,7 +239,7 @@ function atualizarAvisoVagas(){
 }
 
 async function consultarVagas(){
-  if(vendasPausadas) return null;
+  if(vendasPausadas || experienciaRealizada) return null;
   if(!dados.data || !dados.categoria || !dados.experiencia) return null;
 
   const url = APPS_SCRIPT_URL +
@@ -267,6 +283,10 @@ document.getElementById("reservaForm").addEventListener("submit", async (e)=>{
  e.preventDefault();
  if(vendasPausadas){
    alert("As vendas para esta experiência estão temporariamente pausadas.");
+   return;
+ }
+ if(experienciaRealizada){
+   alert("Esta experiência já foi realizada e as vendas estão encerradas.");
    return;
  }
  const form = e.currentTarget;

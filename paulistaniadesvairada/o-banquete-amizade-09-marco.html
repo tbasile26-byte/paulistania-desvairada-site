@@ -65,6 +65,9 @@ h2{font-family:"Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-si
 .producer img{width:100%;height:auto;max-height:520px;object-fit:contain;background:#efeae2}
 .producer h3{font-size:32px;margin:0 0 12px}
 .pull em,.story-copy em{font-style:italic}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#efeae2}
+.story-images.stack{grid-template-columns:1fr}
 .quote-band blockquote em{font-style:italic}
 .producer p{font-size:18px;line-height:1.6;margin:0 0 14px}
 .tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -108,6 +111,7 @@ footer{padding:36px 0 92px}
   h1{font-size:50px}
   .lead{font-size:24px}
   .intro{font-size:16px}
+  .gallery{grid-template-columns:1fr 1fr}
   .grid4,.story-images{grid-template-columns:1fr}
   section{padding:48px 0}
   .nav-cta{display:none}
@@ -207,7 +211,9 @@ footer{padding:36px 0 92px}
         <p>Na edição de março de 2026, o tema foi o pecado. Agora a conversa vai para um assunto mais perto de cada um.</p>
         <p class="pull"><em>Quem foi a última pessoa que você visitou sem avisar?</em></p>
       </div>
-      <div class="story-images" style="grid-template-columns:1fr">
+      <div class="story-images">
+        <img loading="lazy" decoding="async" src="assets/banquete-edicao-grupo.jpg" alt="Participantes conversando em uma edição anterior de O Banquete">
+        <img loading="lazy" decoding="async" src="assets/banquete-edicao-mesa-grande.jpg" alt="Mesa coletiva de O Banquete com petiscos, vinho e livros">
         <img loading="lazy" decoding="async" src="assets/banquete-amizade-conversa.jpg" alt="Amigos conversando à mesa no salão do Tio Dinho">
         <img loading="lazy" decoding="async" src="assets/banquete-amizade-janela.jpg" alt="Pessoas à mesa vistas através da vitrine do restaurante">
       </div>
@@ -226,7 +232,10 @@ footer{padding:36px 0 92px}
           <p>Ou talvez a falta de tempo explique só uma parte. A gente deixa de cultivar uma amizade porque não sabe organizar a própria agenda, ou porque aquela pessoa não era tão importante assim?</p>
           <p class="pull"><em>Você conversa todo dia com alguém que não vê há anos. Isso é amizade ou lembrança de uma amizade?</em></p>
         </div>
-        <img loading="lazy" decoding="async" src="assets/banquete-amizade-mesa-noite.jpg" alt="Participantes conversando ao redor de uma mesa coletiva iluminada à noite" style="width:100%;height:auto;max-height:600px;object-fit:contain;background:#efeae2">
+        <div class="story-images stack">
+          <img loading="lazy" decoding="async" src="assets/banquete-amizade-mesa-noite.jpg" alt="Participantes conversando ao redor de uma mesa coletiva iluminada à noite">
+          <img loading="lazy" decoding="async" src="assets/banquete-edicao-conversa.jpg" alt="Participantes conversando em volta da mesa, com pão e travessas de partilha">
+        </div>
       </div>
     </div>
   </section>
@@ -249,7 +258,20 @@ footer{padding:36px 0 92px}
         <p class="pull"><em>O bilhete vai dobrado no bolso, para ser entregue pessoalmente.</em></p>
       </div>
       <div>
-        <img loading="lazy" decoding="async" src="assets/banquete-amizade-cesta.jpg" alt="Cesta de frutas e pimentões sobre a mesa, ao lado de um livro" style="width:100%;height:auto;max-height:650px;object-fit:contain;background:#efeae2">
+        <img loading="lazy" decoding="async" src="assets/banquete-edicao-epicuro.jpg" alt="Livro de Epicuro sobre a mesa posta de O Banquete" style="width:100%;height:auto;max-height:650px;object-fit:contain;background:#efeae2">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-kicker">Edições anteriores</div>
+      <h2>Outras noites à mesa</h2>
+      <div class="gallery">
+        <img loading="lazy" decoding="async" src="assets/banquete-edicao-petiscos.jpg" alt="Petiscos de partilha e livro sobre a toalha vermelha">
+        <img loading="lazy" decoding="async" src="assets/banquete-edicao-pao-de-queijo.jpg" alt="Pães de queijo, geleia e livros na mesa de O Banquete">
+        <img loading="lazy" decoding="async" src="assets/banquete-edicao-erasmo.jpg" alt="Livro Elogio da Loucura, de Erasmo, sobre a mesa">
+        <img loading="lazy" decoding="async" src="assets/banquete-amizade-cesta.jpg" alt="Cesta de frutas e pimentões sobre a mesa, ao lado de um livro">
       </div>
     </div>
   </section>
@@ -293,7 +315,7 @@ footer{padding:36px 0 92px}
 
   <section>
     <div class="wrap producer">
-      <img loading="lazy" decoding="async" src="assets/banquete-thiago-mediacao.jpg" alt="Mediação à cabeceira da mesa de O Banquete">
+      <img loading="lazy" decoding="async" src="assets/banquete-thiago-basile.jpg" alt="Thiago Basile, chef da Paulistânia Desvairada, de avental no Restaurante Tio Dinho">
       <div>
         <div class="section-kicker">Quem conduz a experiência</div>
         <h3>Thiago Basile, da Paulistânia Desvairada</h3>

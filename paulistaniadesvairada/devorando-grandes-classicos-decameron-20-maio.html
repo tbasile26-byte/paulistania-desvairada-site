@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devorando os Grandes Clássicos — Decameron | Paulistânia Desvairada</title>
+<meta name="description" content="Devorando os Grandes Clássicos: Boccaccio, a peste e o prazer. Oficina de ravioli inspirada no Decameron, dia 20 de maio de 2027, às 19h, em Campinas.">
+<style>
+:root{
+  --ink:#111;
+  --muted:#666;
+  --line:#dedbd4;
+  --paper:#fbfaf7;
+  --accent:#e33b16;
+  --green:#1f7a4b;
+  --blue:#1e5f8a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{width:122px}
+.navlinks{display:flex;gap:28px;align-items:center;font-size:13px;font-weight:800;text-transform:uppercase}
+.navlinks a:hover{color:var(--accent)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:1.8px solid var(--accent);color:var(--accent);font-weight:900;text-transform:uppercase;letter-spacing:.02em}
+.nav-cta{padding:12px 16px;font-size:12px}
+.btn{background:var(--accent);color:#fff;padding:16px 22px;border-radius:2px}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center;padding:44px 0 30px}
+.eyebrow{font-size:13px;font-weight:900;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px}
+h1{font-family:"Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-size:clamp(54px,6vw,86px);line-height:.9;letter-spacing:-.03em;margin:0 0 20px}
+.lead{font-family:Georgia,serif;font-size:clamp(22px,2.4vw,33px);line-height:1.18;margin:0 0 22px;max-width:760px}
+.intro{font-size:18px;line-height:1.62;max-width:760px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 18px}
+.pill{border:1px solid #cfcac0;padding:10px 12px;font-weight:800;font-size:13px;background:#fff}
+.price{font-size:28px;font-weight:900;margin:8px 0 18px}
+.hero-media{background:#efeae2;display:flex;align-items:center;justify-content:center}
+.hero-media img{width:100%;height:auto;max-height:620px;object-fit:contain}
+.notice{margin:22px 0 0;border-left:4px solid var(--accent);padding:14px 16px;background:#fff;font-size:14px;line-height:1.45}
+section{padding:62px 0;border-top:1px solid var(--line)}
+.section-kicker{font-size:12px;font-weight:900;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+h2{font-family:"Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-size:clamp(36px,5vw,66px);line-height:.95;margin:0 0 24px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);padding:22px;min-height:245px}
+.card h3{margin:0 0 10px;font-size:20px}
+.card p{margin:0;line-height:1.55;color:#333}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
+.story-copy p{font-family:Georgia,serif;font-size:20px;line-height:1.65;margin:0 0 18px}
+.pull{font-size:30px!important;line-height:1.23!important;font-weight:700}
+.story-images{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.story-images img{width:100%;height:auto;max-height:430px;object-fit:contain;background:#efeae2}
+.quote-band{background:#111;color:#fff;border-top:0;padding:72px 0}
+.quote-band blockquote{font-family:Georgia,serif;font-size:clamp(32px,5vw,60px);line-height:1.08;margin:0;max-width:1000px}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);background:#fff}
+.step{padding:24px;border-right:1px solid var(--line)}
+.step:last-child{border-right:0}
+.step strong{display:block;color:var(--accent);font-size:12px;text-transform:uppercase;margin-bottom:8px}
+.fit{display:grid;grid-template-columns:1.1fr .9fr;gap:38px}
+.fit ul{margin:0;padding-left:20px;font-size:18px;line-height:1.7}
+.info-box{background:#111;color:#fff;padding:28px}
+.info-box h3{font-size:26px;margin:0 0 16px}
+.info-box p{margin:8px 0;line-height:1.5}
+.home-feature{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:center;background:#fff;border:1px solid var(--line);padding:18px}
+.home-feature img{width:100%;height:auto;max-height:500px;object-fit:contain;background:#efeae2}
+.home-feature h3{font-size:32px;margin:0 0 12px}
+.home-feature p{font-size:18px;line-height:1.6;margin:0 0 14px}
+.tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ticket{background:#fff;border:1px solid var(--line);padding:24px}
+.ticket h3{font-size:24px;margin:0 0 6px}
+.ticket .ticket-price{font-size:36px;font-weight:900;margin:6px 0 14px}
+.ticket p{line-height:1.55;color:#333}
+.ticket .btn{width:100%;margin-top:14px}
+.ticket.moderado{border:2px solid var(--accent)}
+.ticket.incentivo{border-top:4px solid #1e5f8a}
+.ticket.minimo{border-top:4px solid #d54b19}
+.buy-note{margin-top:18px;font-size:14px;line-height:1.55;color:#444}
+.faq details{border-top:1px solid var(--line);padding:18px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{line-height:1.55;color:#333}
+footer{padding:36px 0 92px}
+.footerline{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;text-transform:uppercase;font-weight:700}
+.sticky-buy{display:none}
+@media(max-width:1000px){
+  .timeline{grid-template-columns:1fr 1fr}
+  .step{border-bottom:1px solid var(--line)}
+}
+@media(max-width:900px){
+  .navlinks{display:none}
+  .nav{height:70px}.logo{width:98px}
+  .hero,.story,.fit,.home-feature{grid-template-columns:1fr}
+  .hero{padding-top:28px}
+  .hero-media{order:-1}
+  .hero-media img{max-height:500px}
+  .grid4{grid-template-columns:1fr 1fr}
+  .tickets{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:0}
+  .sticky-buy{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#111;color:#fff;padding:10px 14px;align-items:center;justify-content:space-between;gap:12px}
+  .sticky-buy .btn{padding:12px 16px;white-space:nowrap}
+  .sticky-buy strong{font-size:14px}
+}
+@media(max-width:620px){
+  .wrap{width:min(100% - 24px,1160px)}
+  h1{font-size:52px}
+  .lead{font-size:24px}
+  .intro{font-size:16px}
+  .grid4{grid-template-columns:1fr}
+  .story-images{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .nav-cta{display:none}
+}
+</style>
+
+<link rel="canonical" href="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/devorando-grandes-classicos-decameron-20-maio.html">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paulistânia Desvairada">
+<meta property="og:title" content="Devorando os Grandes Clássicos — Decameron | Paulistânia Desvairada">
+<meta property="og:description" content="Devorando os Grandes Clássicos: Boccaccio, a peste e o prazer. Oficina de ravioli inspirada no Decameron, dia 20 de maio de 2027, às 19h, em Campinas.">
+<meta property="og:url" content="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/devorando-grandes-classicos-decameron-20-maio.html">
+<meta property="og:image" content="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/cat-devorando-decameron.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Devorando os Grandes Clássicos — Decameron | Paulistânia Desvairada">
+<meta name="twitter:description" content="Devorando os Grandes Clássicos: Boccaccio, a peste e o prazer. Oficina de ravioli inspirada no Decameron, dia 20 de maio de 2027, às 19h, em Campinas.">
+<meta name="twitter:image" content="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/cat-devorando-decameron.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Paulistânia Desvairada","url":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/","logo":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/logo.png","email":"paulistaniadesvairada@gmail.com","telephone":"+55 11 97179-9889","sameAs":["https://www.instagram.com/paulistaniadesvairada/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"Devorando os Grandes Clássicos — Decameron","startDate":"2027-05-20T19:00:00-03:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","description":"Devorando os Grandes Clássicos: Boccaccio, a peste e o prazer. Oficina de ravioli inspirada no Decameron, dia 20 de maio de 2027, às 19h, em Campinas.","image":["https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/cat-devorando-decameron.jpg"],"location":{"@type":"Place","name":"Tio Dinho - Cozinha Caipira Contemporânea","address":{"@type":"PostalAddress","streetAddress":"Rua João Leone, 51","addressLocality":"Campinas","addressRegion":"SP","addressCountry":"BR"}},"organizer":{"@type":"Organization","name":"Paulistânia Desvairada","url":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/"},"offers":{"@type":"Offer","url":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/devorando-grandes-classicos-decameron-20-maio.html","price":"120","priceCurrency":"BRL","availability":"https://schema.org/InStock","validFrom":"2026-12-17"}}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html"><img decoding="async" class="logo" src="assets/logo.png" alt="Paulistânia Desvairada"></a>
+    <nav class="navlinks">
+      <a href="experiencias.html">Experiências</a>
+      <a href="agenda.html">Agenda</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <a class="nav-cta" href="#comprar">Garantir meu lugar</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Devorando os Grandes Clássicos</div>
+      <h1>Boccaccio, a peste e o prazer</h1>
+      <p class="lead">Oficina de ravioli com muita literatura.</p>
+      <p class="intro">Inspirada no <strong><em>Decameron</em>, de Giovanni Boccaccio</strong>, a atividade convida os participantes a colocar a mão na massa em uma experiência que aproxima literatura, comida e convivência.</p>
+      <p class="intro">Entre histórias e conversas, o grupo prepara e compartilha um delicioso <strong>ravioli</strong> enquanto explora diferentes formas de imaginar e refletir sobre o bem viver.</p>
+      <p class="intro">No fim, todo mundo senta à mesa e come junto aquilo que ajudou a preparar.</p>
+
+      <div class="meta">
+        <span class="pill">20 MAIO 2027 · QUINTA · 19H</span>
+        <span class="pill">SOUSAS · CAMPINAS</span>
+        <span class="pill">12 LUGARES</span>
+      </div>
+      <div class="price">Bilhete Consciente · R$ 120 · R$ 150 · R$ 180</div>
+      <a class="btn" href="#comprar">Escolher meu bilhete</a>
+      <div class="notice"><strong>Não é preciso ter lido o livro.</strong> As histórias são contadas e conversadas à mesa, enquanto a massa ganha forma.</div>
+    </div>
+
+    <div class="hero-media">
+      <img fetchpriority="high" decoding="async" src="assets/cat-devorando-decameron.jpg" alt="Livro Decameron entre frutas e ingredientes sobre a mesa">
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-kicker">Em poucos segundos</div>
+      <h2>O que você vai encontrar</h2>
+      <div class="grid4">
+        <article class="card">
+          <h3>Um grande clássico</h3>
+          <p>O <em>Decameron</em>, de Boccaccio, é o ponto de partida: histórias contadas por jovens que se refugiam da peste e reorganizam a vida em comum.</p>
+        </article>
+        <article class="card">
+          <h3>Mão na massa</h3>
+          <p>Você participa do preparo do ravioli: abre a massa, recheia, fecha e acompanha a transformação dos ingredientes.</p>
+        </article>
+        <article class="card">
+          <h3>Conversa sobre o bem viver</h3>
+          <p>Entre uma história e outra, a mesa conversa sobre prazer, convivência e o que realmente nos basta para viver bem.</p>
+        </article>
+        <article class="card">
+          <h3>Jantar à mesa</h3>
+          <p>A noite termina com o grupo reunido, comendo junto o ravioli que acabou de preparar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap story">
+      <div class="story-copy">
+        <div class="section-kicker">Por que Devorando os Grandes Clássicos?</div>
+        <h2>Devore a literatura aprendendo gastronomia</h2>
+        <p>Literatura e comida entram na mesma mesa. Obras e autores servem de ponto de partida para leituras, conversas e experiências gastronômicas.</p>
+        <p>No <em>Decameron</em>, enquanto a Peste Negra assola Florença, dez jovens se refugiam em um jardim e passam os dias contando histórias, comendo e convivendo. Contar histórias e dividir a mesa vira uma maneira de suportar o mundo.</p>
+        <p class="pull">Comer junto e contar histórias: duas formas antigas de bem viver.</p>
+      </div>
+      <div class="story-images">
+        <img loading="lazy" decoding="async" src="assets/banquete-amizade-cesta.jpg" alt="Cesta de frutas e pimentões sobre a mesa, ao lado do livro Decameron">
+        <img loading="lazy" decoding="async" src="assets/massa-farinha-maos.jpg" alt="Mãos preparando a base da massa fresca">
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote>Os dez jovens fugiram da realidade ou <strong>encontraram uma maneira de suportá-la?</strong></blockquote>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-kicker">Como funciona</div>
+      <h2>A noite em cinco movimentos</h2>
+      <div class="timeline">
+        <div class="step"><strong>01 · Entrar na história</strong><span>O <em>Decameron</em>, a peste e o jardim onde os jovens se refugiam.</span></div>
+        <div class="step"><strong>02 · Fazer a massa</strong><span>Ingredientes, textura e ponto da massa fresca.</span></div>
+        <div class="step"><strong>03 · Rechear e fechar</strong><span>Cada participante modela seus raviolis com as próprias mãos.</span></div>
+        <div class="step"><strong>04 · Conversar</strong><span>Histórias e perguntas sobre prazer, convivência e bem viver.</span></div>
+        <div class="step"><strong>05 · Jantar junto</strong><span>Tudo termina em torno da mesa, compartilhando o que o grupo preparou.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap fit">
+      <div>
+        <div class="section-kicker">Para quem é</div>
+        <h2>Essa experiência é para você se...</h2>
+        <ul>
+          <li>gosta de literatura e de boa comida;</li>
+          <li>quer aprender a fazer ravioli;</li>
+          <li>gosta de experiências gastronômicas participativas;</li>
+          <li>quer conhecer pessoas novas em um ambiente descontraído;</li>
+          <li>gosta de conversar sobre ideias enquanto cozinha;</li>
+          <li>ou simplesmente quer cozinhar, jantar e passar uma noite diferente.</li>
+        </ul>
+      </div>
+      <aside class="info-box">
+        <h3>Você pode vir sozinho.</h3>
+        <p>O grupo pequeno e o preparo coletivo facilitam a integração. A cozinha e as histórias fazem a conversa acontecer sem esforço.</p>
+        <p>Não é preciso ter experiência com massa fresca nem ter lido o <em>Decameron</em>.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="comprar">
+    <div class="wrap">
+      <div class="section-kicker">Bilhete Consciente</div>
+      <h2>Você escolhe quanto pagar</h2>
+      <p style="font-size:18px;line-height:1.6;max-width:850px;margin-bottom:28px">A experiência é a mesma para todos. Você escolhe o valor de acordo com sua realidade e com o quanto deseja apoiar a continuidade do projeto.</p>
+
+      <div class="tickets">
+        <article class="ticket minimo">
+          <h3>Mínimo</h3>
+          <div class="ticket-price">R$ 120</div>
+          <p>Cobre o básico necessário para realizar a experiência e garantir sua participação.</p>
+          <a class="btn" href="checkout.html?experiencia=Decameron&categoria=Devorando%20os%20Grandes%20Cl%C3%A1ssicos&data=20/05/2027&bilhete=Bilhete%20Consciente&valor=120">Escolher R$ 120</a>
+        </article>
+
+        <article class="ticket moderado">
+          <h3>Moderado</h3>
+          <div class="ticket-price">R$ 150</div>
+          <p>Um valor mais equilibrado, que ajuda a sustentar a continuidade do projeto e das próximas experiências.</p>
+          <a class="btn" href="checkout.html?experiencia=Decameron&categoria=Devorando%20os%20Grandes%20Cl%C3%A1ssicos&data=20/05/2027&bilhete=Bilhete%20Consciente&valor=150">Escolher R$ 150</a>
+        </article>
+
+        <article class="ticket incentivo">
+          <h3>Incentivo</h3>
+          <div class="ticket-price">R$ 180</div>
+          <p>Para quem pode e deseja apoiar ainda mais a realização e o fortalecimento de novas experiências.</p>
+          <a class="btn" href="checkout.html?experiencia=Decameron&categoria=Devorando%20os%20Grandes%20Cl%C3%A1ssicos&data=20/05/2027&bilhete=Bilhete%20Consciente&valor=180">Escolher R$ 180</a>
+        </article>
+      </div>
+
+      <p class="buy-note"><strong>Quinta, 20 de maio de 2027, às 19h</strong> · 12 lugares · Paulistânia Desvairada / Restaurante Tio Dinho · Rua João Leone, 51 · Sousas · Campinas.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <div class="section-kicker">Dúvidas rápidas</div>
+      <h2>Antes de comprar</h2>
+      <details><summary>Preciso ter lido o Decameron?</summary><p>Não. As histórias são apresentadas e conversadas durante a experiência.</p></details>
+      <details><summary>Preciso saber cozinhar?</summary><p>Não. O aprendizado acontece pela prática, com orientação ao longo de todo o processo.</p></details>
+      <details><summary>Posso ir sozinho?</summary><p>Sim. O grupo pequeno e a dinâmica de cozinhar junto facilitam muito a integração entre as pessoas.</p></details>
+      <details><summary>O jantar está incluído?</summary><p>Sim. O grupo cozinha e depois janta junto o ravioli que preparou durante a experiência.</p></details>
+      <details><summary>Qual a diferença entre os valores do Bilhete Consciente?</summary><p>A experiência é a mesma para todos. O valor mínimo cobre o básico da produção; o moderado contribui de forma mais equilibrada para a continuidade do projeto; e o incentivo apoia ainda mais a realização de novas experiências.</p></details>
+      <details><summary>Posso levar minha própria bebida?</summary><p>Sim. Também vendemos bebidas no local. Se preferir trazer a sua, cobramos <strong>taxa de rolha de R$ 25 por garrafa</strong>.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footerline">
+    <span>© 2026 Paulistânia Desvairada</span>
+    <span>paulistaniadesvairada@gmail.com</span>
+  </div>
+</footer>
+
+<div class="sticky-buy">
+  <strong>20 MAI · 19H · A PARTIR DE R$ 120</strong>
+  <a class="btn" href="#comprar">Escolher bilhete</a>
+</div>
+<script src="assets/experiencia-encerrada.js" data-data="2027-05-20"></script>
+</body>
+<script src="assets/chatbot-data.js"></script><script src="assets/chatbot.js"></script></html>

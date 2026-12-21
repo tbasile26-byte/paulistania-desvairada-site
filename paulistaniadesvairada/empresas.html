@@ -1,78 +1,180 @@
-<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>Eventos para Empresas | Paulistânia Desvairada</title><style>
-:root{--ink:#171411;--paper:#f6f1e8;--orange:#df4b23;--gold:#c89b46;--dark:#201b17;--line:#d7cabb;--white:#fffdf9}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
-a{text-decoration:none;color:inherit}img{display:block;width:100%}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(246,241,232,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{height:76px;display:flex;align-items:center;gap:28px}.brand{font-family:Impact,'Arial Narrow',sans-serif;font-size:23px;letter-spacing:.03em;text-transform:uppercase}
-nav{margin-left:auto;display:flex;gap:22px;font:700 11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em}.cta{background:var(--orange);color:white;padding:12px 15px;font:800 11px Arial,sans-serif;text-transform:uppercase}
-.hero{min-height:690px;display:grid;place-items:end start;position:relative;color:white;background-size:cover;background-position:center}
-.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,12,9,.82),rgba(16,12,9,.34) 55%,rgba(16,12,9,.08))}
-.hero .inner{position:relative;z-index:1;padding:92px 0;width:min(760px,90%)}.eyebrow{font:800 11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em;color:var(--orange);margin-bottom:14px}
-.hero .eyebrow{color:#f1bd64}h1,h2,h3{font-family:Impact,'Arial Narrow',Arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:0}
-h1{font-size:clamp(54px,7vw,94px);line-height:.92}h2{font-size:clamp(38px,5vw,64px);line-height:.96}h3{font-size:25px;line-height:1}
-.lead{font-size:clamp(21px,2.2vw,30px);line-height:1.28;margin:22px 0 16px}.hero p:not(.lead){font-size:18px;line-height:1.6;max-width:690px}.btn{display:inline-block;margin-top:16px;background:var(--orange);color:white;padding:15px 20px;font:900 12px Arial,sans-serif;text-transform:uppercase}
-section{padding:78px 0;border-top:1px solid var(--line)}.white{background:var(--white)}.dark{background:var(--dark);color:white}.gold{background:#d0a04a}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.copy p{font-size:18px;line-height:1.68}.photo{height:520px;object-fit:cover}
-.photo.short{height:410px}.quote{font-size:clamp(28px,4vw,48px);line-height:1.16;margin:0}
-.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px}.card{background:white;color:var(--ink);border:1px solid var(--line);padding:24px 20px;min-height:270px}.card h3{font-size:21px}.card p{font-size:15px;line-height:1.55}
-.gallery{display:grid;grid-template-columns:1.25fr .75fr;gap:14px}.gallery img{height:430px;object-fit:cover}.gallery .stack{display:grid;grid-template-rows:1fr 1fr;gap:14px}.gallery .stack img{height:208px}
-.process{font-size:20px;line-height:1.5;font-weight:bold;margin-top:24px}
-.formwrap{max-width:920px}.formsec{margin-top:44px}.formsec h3{margin-bottom:18px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{margin-bottom:18px}label{display:block;font:800 12px Arial,sans-serif;text-transform:uppercase;margin-bottom:7px}
-input,select,textarea{width:100%;padding:13px;border:1px solid #bcae9f;background:#fff;font:16px Arial,sans-serif}textarea{min-height:110px}.full{grid-column:1/-1}
-footer{padding:38px 0;background:#15120f;color:#eee;font:700 11px Arial,sans-serif;text-transform:uppercase}
-@media(max-width:900px){nav{display:none}.grid2,.cards,.gallery,.formgrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{min-height:610px}.photo{height:430px}.gallery .stack{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gallery .stack img{height:250px}}
-@media(max-width:620px){.wrap{width:min(100% - 24px,1180px)}section{padding:56px 0}.cards{grid-template-columns:1fr}.hero .inner{padding:70px 0}.photo{height:350px}.gallery img{height:330px}.gallery .stack{grid-template-columns:1fr}.gallery .stack img{height:300px}}
-
-.brand-logo img{width:118px;height:auto;max-height:58px;object-fit:contain}.mobile-toggle{display:none;margin-left:auto;border:1px solid var(--line);background:transparent;font-size:25px;padding:6px 10px}.form-status{display:none;margin-top:18px;padding:14px;border:1px solid var(--line);font:700 13px Arial,sans-serif;line-height:1.5}.btn[disabled]{opacity:.6;cursor:wait}.form-photo{padding:0;border-top:0;background:var(--white)}.form-photo img{width:100%;height:430px;object-fit:cover;object-position:center 48%}
-@media(max-width:900px){.nav{gap:12px}.nav nav{display:none;position:absolute;top:76px;left:0;right:0;margin:0;background:var(--paper);padding:18px 20px;border-bottom:1px solid var(--line);flex-direction:column}.nav nav.open{display:flex}.nav .cta{display:none}.mobile-toggle{display:block}.brand-logo{margin-right:auto}.form-photo img{height:330px}}
-</style><meta content="Eventos para empresas, team building, confraternizações e experiências culturais e gastronômicas sob medida da Paulistânia Desvairada, em Campinas." name="description"/><link href="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/empresas.html" rel="canonical"/></head><body>
-<header><div class="wrap nav"><a class="brand brand-logo" href="index.html"><img alt="Paulistânia Desvairada" src="assets/logo.png"/></a><nav id="menu"><a href="experiencias.html">Experiências</a><a href="agenda.html">Agenda</a><a href="sobre.html">Sobre</a><a href="na-midia.html">Na mídia</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a href="politica-de-compras.html">Política de compras</a><a href="empresas.html">Empresas</a><a href="contato.html">Contato</a></nav><a class="cta" href="#formulario">Quero pensar uma experiência</a><button aria-label="Abrir menu" class="mobile-toggle" onclick="document.getElementById('menu').classList.toggle('open')" type="button">☰</button></div></header>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eventos para Empresas | Paulistânia Desvairada</title>
+<meta name="description" content="Eventos para empresas, team building, confraternizações e experiências culturais e gastronômicas sob medida da Paulistânia Desvairada, em Campinas.">
+<link rel="canonical" href="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/empresas.html">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paulistânia Desvairada">
+<meta property="og:title" content="Eventos para Empresas | Paulistânia Desvairada">
+<meta property="og:description" content="Eventos para empresas, team building, confraternizações e experiências culturais e gastronômicas sob medida da Paulistânia Desvairada, em Campinas.">
+<meta property="og:url" content="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/empresas.html">
+<meta property="og:image" content="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/empresas-evento-corporativo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:BC;font-weight:700;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:BC;font-weight:800;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Lit;font-weight:200 900;font-display:swap;src:url(assets/fonts/literata-latin-wght-normal.woff2) format('woff2')}
+:root{--ink:#161616;--y:#f7b52c;--o:#f04b23;--g:#1f6b43;--b:#174a6b;--w:#fff;--o2:#d23a14}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.55 Lit,Georgia,serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}h1,h2,h3,p{margin:0}
+.w{width:min(1280px,100% - 96px);margin-inline:auto}
+h1,h2,h3,.f{font-family:BC,'Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;line-height:.92}
+h2{font-size:68px;line-height:1;text-wrap:balance}
+.bt{display:inline-block;font:700 20px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase;background:var(--ink);color:#fff;padding:17px 26px 18px;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
+.lk{font:700 20px/1.2 BC,'Arial Narrow',sans-serif;text-transform:uppercase;border-bottom:3px solid var(--o);padding-bottom:3px;display:inline-block}
+/* placa de rua */
+.pl{display:inline-block;background:var(--ink);padding:6px;clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 12px,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px),0 12px)}
+.pl{line-height:1}.pl b{display:block;background:#fbf7ee;color:var(--ink);font:800 25px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase;padding:9px 17px 10px;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 9px),calc(100% - 9px) 100%,9px 100%,0 calc(100% - 9px),0 9px)}
+header{position:sticky;top:0;z-index:20;background:#fff}header .w{display:flex;align-items:center;gap:38px;height:96px}header img{width:88px;height:88px;object-fit:contain}.logo{margin-right:auto}
+.menu{display:flex;gap:38px}.menu a{font:700 20px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase}.mb{display:none}
+.hero{background:var(--y);position:relative;overflow:hidden}
+.hero{--l:max(43.75vw,50vw - 120px)}.hero .w{min-height:690px;padding-block:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;z-index:2}
+h1{font-size:clamp(74px,8.5vw,122px);line-height:.84}.hero p{font-size:20px;line-height:1.5;max-width:min(430px,43.75vw - 70px);margin:26px 0 28px}
+.hero svg{position:absolute;left:var(--l);top:50%;transform:translateY(-50%);width:max(810px,100vw - var(--l));height:auto;min-height:100%}
+.nx{background:var(--ink);color:#fff}.nx .w{display:grid;grid-template-columns:auto auto 1fr auto auto;gap:34px;align-items:center;padding:22px 0}
+.nx .l{font:600 19px/1.1 BC,'Arial Narrow',sans-serif;color:var(--y)}.nx .d{font-size:42px}.nx .t{font-size:32px}.nx .t span{display:block;font:400 16px/1.4 Lit,Georgia,serif;text-transform:none;margin-top:4px}.nx .v{font-size:15px;line-height:1.4}.nx .bt{background:var(--o2)}.nx[hidden]{display:none}
+.sec{padding:92px 0}.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}
+.ag{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.event{display:flex;flex-direction:column;position:relative}.event[hidden]{display:none}.event img{height:350px}
+.dt{position:absolute;left:0;top:0;padding:12px 16px;display:flex;gap:11px;align-items:center;color:#fff;pointer-events:none}.dt.y{background:var(--y);color:var(--ink)}.dt.o{background:var(--o);color:var(--ink)}.dt.g{background:var(--g)}.dt.b{background:var(--b)}
+.dt strong{font:800 66px/.8 BC,'Arial Narrow',sans-serif;padding-bottom:5px}.dt span{font:700 19px/1.05 BC,'Arial Narrow',sans-serif;text-transform:uppercase}
+.event small{font:700 18px/1.1 BC,'Arial Narrow',sans-serif;margin:18px 0 5px}.event h3{font-size:33px}.event p{font-size:16px;line-height:1.5;margin:10px 0 16px}
+.ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:2px solid var(--ink);padding-top:14px}.ft span{font-size:14px;line-height:1.3}.ft b{font:700 21px/1.1 BC,'Arial Narrow',sans-serif;display:block}.event .bt{font-size:18px;padding:14px 18px 15px;background:var(--o2)}
+.vazio{font-size:20px}.vazio a{font-weight:700;text-decoration:underline}
+.ct{background:var(--b);color:#fff}.ct .hd p{max-width:440px}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:46px 22px}.cg img{height:290px}.cg .pl{margin:-32px 0 0 -8px;position:relative;transform:rotate(var(--r))}.cg p{font-size:16px;line-height:1.45;margin-top:12px}
+.bc{display:grid;grid-template-columns:.85fr 1.4fr;gap:60px;align-items:center}.bc p{margin-top:20px}
+.lz{display:grid;grid-template-columns:repeat(3,1fr)}.lz div{aspect-ratio:1/1.32;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:var(--c);color:var(--k,#fff);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 38px}
+.lz .f{font-size:34px}.lz p{font-size:15px;line-height:1.35;margin-top:8px}
+.em{background:var(--o);display:grid;grid-template-columns:1fr 1fr}.em img{height:560px}.em div{padding:0 64px 0 max(48px,calc(50vw - 640px));align-self:center}.em p{margin:22px 0 28px;font-size:18px;max-width:480px}
+.so{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}.so img{height:520px;object-position:60% 40%}.so p{margin:20px 0}
+.md{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.md img{height:250px}.md small{display:block;font:700 18px/1 BC,'Arial Narrow',sans-serif;color:#bd3210;margin:16px 0 6px}.md h3{font-size:27px;line-height:1}
+.lv{background:#f7eedb}.lv .w{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}.lv img{height:430px}.lv p{margin:20px 0 24px}
+.nw{background:var(--g);color:#fff}.nw .w{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}.nw form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.nw input{font:16px/1.2 Lit,Georgia,serif;background:#fff;color:var(--ink);border:0;border-radius:0;padding:19px 18px;width:100%}.nw input::placeholder{color:#5d5d5d;opacity:1}.nw input:first-child{grid-column:1/-1}.nw form small,.nw form p{grid-column:1/-1}#communityBtn{grid-column:1/-1;background:#fff;color:var(--ink);text-align:center}.nw .bt[disabled]{opacity:.6;cursor:wait}.nw .bt{background:var(--y);color:var(--ink);text-align:center;font-size:22px;padding:20px}.nw small{grid-column:1/-1;font-size:14px}.nw p{margin-top:18px}
+.nw .bt{grid-column:1/-1}
+footer{background:var(--ink);color:#fff;padding:54px 0;font-size:16px}footer .w{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}footer .f{font-size:30px}footer a{display:block;margin-bottom:7px}
+.bt{border:0;cursor:pointer}a:hover .pl{--r:0deg}.pl{transition:transform .2s}.bt:hover{filter:brightness(1.12)}h3 a:hover,.md a:hover h3,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}.ct :focus-visible,.nx :focus-visible,.nw :focus-visible,footer :focus-visible{outline-color:var(--y)}.bt:focus-visible{outline-offset:-6px;outline-color:#fff}
+html{scroll-behavior:smooth;scroll-padding-top:96px}.mb{border:0;background:none;padding:11px 7px;cursor:pointer}.mb span{display:block;width:30px;height:4px;background:var(--ink);margin:4px 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pl{transition:none}}
+@media(max-width:1100px){.ag{grid-template-columns:1fr 1fr;row-gap:44px}.cg{grid-template-columns:1fr 1fr}.w{width:calc(100% - 64px)}h2{font-size:56px}.menu{gap:24px}header .w{gap:24px}.em div{padding:40px 32px}.lz div{padding:0 26px}.nx .w{gap:22px}.bc,.so,.lv .w,.nw .w{gap:40px}footer .w{grid-template-columns:1fr 1fr}}
+.nx b{font-weight:inherit}@media(max-width:860px){
+.w{width:calc(100% - 40px)}h2{font-size:48px}header .w{height:76px;gap:14px}header img{width:66px;height:66px}.menu{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:4px 20px 18px;border-bottom:4px solid var(--ink)}.menu.open{display:flex}.menu a{font-size:26px;padding:14px 0;border-bottom:1px solid #ddd}html{scroll-padding-top:76px}header .bt{font-size:18px;padding:13px 17px 14px}.mb{display:block}
+.hero .w{min-height:0;padding:34px 0 0}h1{font-size:min(78px,20vw)}.hero p{max-width:480px;font-size:18px;margin:18px 0 22px}.hero svg{position:static;transform:none;min-height:0;width:125%;height:auto;margin:10px 0 0 -12%;display:block}
+.nx .w{grid-template-columns:auto 1fr;gap:12px 20px}.nx .l,.nx .v{grid-column:1/-1}.nx .bt{grid-column:1/-1;text-align:center}
+.sec{padding:60px 0}.hd{display:block;margin-bottom:28px}.hd .lk,.hd p{margin-top:16px}
+.event img{height:300px}
+.cg{grid-template-columns:1fr 1fr;gap:32px 14px}.cg img{height:190px}.cg .pl b{font-size:19px;padding:7px 10px 8px}.cg .pl{margin-left:-4px;margin-top:-26px;padding:5px}.cg p{font-size:15px}
+.bc,.so,.lv .w,.nw .w{grid-template-columns:1fr;gap:32px}.lz{grid-template-columns:1fr}.em{grid-template-columns:1fr}.em img{height:300px;order:-1}.em div{padding:44px 20px}.so img,.lv img{height:300px}
+footer .w{grid-template-columns:1fr 1fr}footer .w>div:first-child{grid-column:1/-1}}
+@media(max-width:860px){.nx .l br{display:none}.lz{width:100%;gap:14px}.lz div{aspect-ratio:auto;clip-path:none;background:none;color:var(--ink);display:grid;grid-template-columns:46px 1fr;column-gap:16px;text-align:left;padding:0;margin:0!important;justify-content:start}.lz div:before{content:"";grid-row:1/3;width:46px;height:60px;background:var(--c);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}.lz .f{font-size:28px}.lz p{margin-top:3px}footer .w{grid-template-columns:1fr;gap:22px}}
+@media(min-width:861px){.nx .w{grid-template-columns:auto auto auto auto 1fr}.nx .bt{justify-self:start}}
+/* espaço livre à direita para o botão do chat */
+@media(min-width:861px) and (max-width:1700px){.nx .w{padding-right:170px}}
+@media(min-width:861px) and (max-width:1100px){.nx .v{display:none}.nx .w{grid-template-columns:auto auto auto 1fr}}
+@media(min-width:621px) and (max-width:860px){.em img,.so img,.lv img{height:440px}.cg img{height:260px}}
+@media(max-width:620px){.ag,.md{grid-template-columns:1fr;gap:42px}.md{gap:32px}}
+/* Páginas internas */
+.menu a.on{text-decoration:underline;text-decoration-color:var(--o);text-decoration-thickness:4px;text-underline-offset:9px}
+.ha{position:relative;overflow:hidden}.ha.b{background:var(--b);color:#fff}.ha.o{background:var(--o)}.ha.y{background:var(--y)}.ha .w{min-height:540px;padding-block:44px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;z-index:1}.ha h1{font-size:clamp(56px,6.4vw,92px);line-height:.9;max-width:min(500px,43.75vw - 56px)}.ha p{font-size:18px;line-height:1.5;margin-top:18px;max-width:min(460px,43.75vw - 70px)}.ha .ld{font-size:22px;line-height:1.35;margin-top:22px}.ha .bt{margin-top:26px}
+.ha svg{position:absolute;top:50%;transform:translateY(-50%);left:max(43.75vw,50vw - 120px);height:100%;min-height:540px;width:auto;aspect-ratio:1600/480}
+.du{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.du p{margin-top:18px;max-width:560px}.du .ld{font-size:22px;line-height:1.35}
+.fo{position:relative;padding:0 0 22px 22px}.fo.r{padding:0 22px 22px 0}.fo img{height:480px;position:relative}.fo:before{content:"";position:absolute;left:0;bottom:0;width:46%;height:62%;background:var(--c)}.fo.r:before{left:auto;right:0}
+@media(max-width:1100px){.du{gap:40px}.fo img{height:400px}}
+@media(max-width:860px){.ha .w{min-height:0;padding:34px 0 26px}.ha h1{font-size:min(64px,15.5vw);max-width:none}.ha p{max-width:520px}.ha svg{position:static;transform:none;display:block;width:240%;height:auto;min-height:0}.du{grid-template-columns:1fr;gap:28px}.fo img{height:320px}}
+@media(max-width:380px){h2,.fr h2{font-size:min(48px,12.4vw)}}
+@media(min-width:621px) and (max-width:860px){.fo img{height:440px}.ha svg{width:200%}}
+.tb{background:var(--ink);color:#fff}
+.fm{background:#f7eedb}.fm .hd p{max-width:560px}.cs{display:grid;grid-template-columns:repeat(6,1fr);gap:46px 22px}.cs article{grid-column:span 2}.cs article:nth-child(n+4){grid-column:span 3}.cs img{height:300px}.cs .pl{margin:-32px 0 0 -8px;position:relative;transform:rotate(var(--r))}.cs p{font-size:16px;line-height:1.5;margin-top:12px;max-width:560px}
+.fx{display:grid;grid-template-columns:repeat(4,1fr);background:var(--b);overflow:hidden}.fx img{height:auto;aspect-ratio:1/1.3;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.cd{background:var(--y)}.cd ol{list-style:none;counter-reset:p;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.cd li{counter-increment:p;border-top:6px solid var(--ink);padding-top:14px;font:800 28px/1.02 BC,'Arial Narrow',sans-serif;text-transform:uppercase}.cd li:before{content:counter(p);display:block;font-size:52px;line-height:1;color:#a82a0d}
+.ci{background:var(--ink);color:#fff}.ci blockquote{margin:0;font:800 50px/1.04 BC,'Arial Narrow',sans-serif;text-transform:uppercase;text-wrap:balance}
+.fr .w{display:grid;grid-template-columns:.62fr 1.4fr;gap:72px;align-items:start}.fr aside{position:sticky;top:120px}.fr h2{font-size:58px}.fr aside img{height:380px;margin-top:30px}
+.formsec{border:0;padding:0;margin:0 0 40px}.formsec legend{font:800 32px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase;padding:0 0 16px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px 18px;align-items:end;border-top:2px solid var(--ink);padding-top:20px}.full{grid-column:1/-1}.field label{display:block;font-size:15px;line-height:1.35;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;font:16px/1.3 Lit,Georgia,serif;color:var(--ink);background:#fff;border:2px solid #77706a;border-radius:0;padding:14px 13px}.field select{height:54px}.field textarea{min-height:120px;resize:vertical;display:block}.fr form .bt{background:var(--o2);font-size:22px;padding:20px 30px}.fr .bt[disabled]{opacity:.6;cursor:wait}.form-status{display:none;margin-top:18px;padding:16px;border:2px solid var(--ink)}
+@media(max-width:1100px){.cs{grid-template-columns:1fr 1fr}.cs article,.cs article:nth-child(n+4){grid-column:auto}.cs article:last-child{grid-column:1/-1}.ci blockquote{font-size:38px}.fr .w{gap:40px}.fr h2{font-size:44px}}
+@media(max-width:860px){.fx{grid-template-columns:1fr 1fr}.cd ol{grid-template-columns:1fr 1fr}.cd li{font-size:24px}.ci blockquote{font-size:34px}.fr .w{grid-template-columns:1fr;gap:32px}.fr aside{position:static}.fr aside img{height:300px}}
+@media(max-width:620px){.cs{grid-template-columns:1fr;gap:36px}.cs img{height:250px}.formgrid{grid-template-columns:1fr}.fr form .bt{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="index.html"><img src="assets/home/logo.png" width="88" height="88" alt="Paulistânia Desvairada"></a>
+<nav class="menu" id="menu" aria-label="Principal"><a href="agenda.html">Agenda</a><a href="experiencias.html">Experiências</a><a href="empresas.html" class="on" aria-current="page">Empresas</a><a href="sobre.html">Sobre</a><a href="na-midia.html">Na mídia</a></nav>
+<a class="bt" id="irAgenda" href="agenda.html">Reservar</a><button class="mb" id="abrirMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button></div></header>
 <main>
-<section class="hero" style="background-image:url('assets/empresas-evento-corporativo.jpg')"><div class="wrap"><div class="inner"><div class="eyebrow">Empresas</div><h1>Eventos para empresas</h1><p class="lead"><strong>Experiências que aproximam pessoas pela comida, pela cultura e pela conversa.</strong></p><p>A Paulistânia Desvairada cria experiências culturais e gastronômicas para empresas que querem reunir pessoas de uma maneira diferente.</p><p>Team building, confraternizações, encontros de equipes, ações de relacionamento e celebrações podem ganhar outros sabores quando todos se encontram em volta da mesa.</p><a class="btn" href="#formulario">Quero pensar uma experiência</a></div></div></section>
-<section class="white"><div class="wrap grid2"><div class="copy"><div class="eyebrow">Encontro</div><h2>Um delicioso evento corporativo</h2><p>Acreditamos na mesa como um lugar de encontro.</p><p>Por isso, nossas experiências combinam gastronomia, cultura e participação para criar momentos em que as pessoas possam cozinhar, comer, descobrir, conversar e compartilhar, indo além de um simples treinamento empresarial.</p></div><img alt="Experiência cultural e gastronômica em torno da mesa" class="photo" src="assets/empresas-cultura-conversa.jpg"/></div></section>
-<section class="dark"><div class="wrap grid2"><img alt="Participantes preparando massa juntos" class="photo" src="assets/empresas-oficina-mesa.jpg"/><div class="copy"><div class="eyebrow">Colaboração</div><h2>Team building à mesa</h2><p>Cozinhar juntos exige organização, escuta, divisão de tarefas, improviso e colaboração.</p><p>Em algumas de nossas experiências, os participantes deixam de ser apenas convidados e passam a construir juntos aquilo que depois será colocado à mesa.</p><p>É uma maneira leve e espontânea de trabalhar relações de equipe enquanto todos compartilham uma experiência gastronômica e cultural.</p></div></div></section>
-<section><div class="wrap"><div class="eyebrow">Formatos</div><h2>Escolha um caminho</h2><p class="lead">Podemos adaptar diferentes experiências da Paulistânia Desvairada ao perfil e aos objetivos de cada grupo. Entre elas:</p>
-<div class="cards">
-<div class="card"><h3>Cozinhando Juntos</h3><p>Uma experiência especialmente interessante para team building. O grupo participa do preparo e, ao final, todos se sentam à mesa para comer aquilo que construíram juntos.</p></div>
-<div class="card"><h3>Devorando os Grandes Clássicos</h3><p>Assim como o Cozinhando Juntos, essa oficina envolve a construção de um prato, mas relacionado a uma obra literária. Excelente para trabalhar as conexões e discutir ideias.</p></div>
-<div class="card"><h3>Oficina Comestível</h3><p>Um ingrediente, uma história e muitas descobertas. Oficinas que aproximam os participantes de ingredientes, produtores, técnicas e saberes ligados à alimentação.</p></div>
-<div class="card"><h3>O Banquete</h3><p>Uma mesa, comida e uma boa questão contemporânea para debater. Uma experiência inspirada na tradição dos banquetes como espaços de convivência, reflexão e troca de ideias. Mais do que uma palestra para empresa — conteúdo importante para refletir, com comida!</p></div>
-<div class="card"><h3>Sob Medida</h3><p>Também podemos desenvolver uma proposta a partir de um tema, objetivo ou ocasião específica da empresa.</p></div>
+<section class="ha o"><div class="w"><h1>Eventos para empresas</h1><p class="ld">Experiências que aproximam pessoas pela comida, pela cultura e pela conversa.</p><p>A Paulistânia Desvairada cria experiências culturais e gastronômicas para empresas que querem reunir pessoas de uma maneira diferente.</p><a class="bt" href="#formulario">Quero pensar uma experiência</a></div>
+<svg viewBox="0 0 1600 480" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Grupos cozinhando e conversando em eventos da Paulistânia Desvairada">
+<polygon points="320,-240 480,0 320,240 160,0" fill="#f7b52c"/><polygon points="320,-240 480,0 320,240" opacity=".09"/>
+<polygon points="320,240 480,480 320,720 160,480" fill="#174a6b"/><polygon points="320,240 480,480 320,720" opacity=".09"/>
+<polygon points="640,-240 800,0 640,240 480,0" fill="#1f6b43"/><polygon points="640,-240 800,0 640,240" opacity=".09"/>
+<polygon points="640,240 800,480 640,720 480,480" fill="#fbf7ee"/><polygon points="640,240 800,480 640,720" opacity=".09"/>
+<polygon points="960,-240 1120,0 960,240 800,0" fill="#174a6b"/><polygon points="960,-240 1120,0 960,240" opacity=".09"/>
+<polygon points="960,240 1120,480 960,720 800,480" fill="#f7b52c"/><polygon points="960,240 1120,480 960,720" opacity=".09"/>
+<polygon points="1280,-240 1440,0 1280,240 1120,0" fill="#fbf7ee"/><polygon points="1280,-240 1440,0 1280,240" opacity=".09"/>
+<polygon points="1280,240 1440,480 1280,720 1120,480" fill="#1f6b43"/><polygon points="1280,240 1440,480 1280,720" opacity=".09"/>
+<clipPath id="s0"><polygon points="160,0 320,240 160,480 0,240"/></clipPath><image href="assets/home/exp-massa-coloridas-grupo.webp" x="0" y="0" width="320" height="480" preserveAspectRatio="xMidYMid slice" clip-path="url(#s0)"/>
+<clipPath id="s1"><polygon points="480,0 640,240 480,480 320,240"/></clipPath><image href="assets/home/empresas.webp" x="320" y="0" width="320" height="480" preserveAspectRatio="xMaxYMid slice" clip-path="url(#s1)"/>
+<clipPath id="s2"><polygon points="800,0 960,240 800,480 640,240"/></clipPath><image href="assets/home/emp-cultura-conversa.webp" x="640" y="0" width="320" height="480" preserveAspectRatio="xMinYMid slice" clip-path="url(#s2)"/>
+<clipPath id="s3"><polygon points="1120,0 1280,240 1120,480 960,240"/></clipPath><image href="assets/home/emp-cozinha-grupo.webp" x="960" y="0" width="320" height="480" preserveAspectRatio="xMidYMid slice" clip-path="url(#s3)"/>
+<clipPath id="s4"><polygon points="1440,0 1600,240 1440,480 1280,240"/></clipPath><image href="assets/home/serie-banquete.webp" x="1280" y="0" width="320" height="480" preserveAspectRatio="xMidYMid slice" clip-path="url(#s4)"/>
+</svg></section>
+<section class="sec"><div class="w du"><div><h2>Um delicioso evento corporativo</h2><p>Team building, confraternizações, encontros de equipes, ações de relacionamento e celebrações podem ganhar outros sabores quando todos se encontram em volta da mesa.</p><p>Acreditamos na mesa como um lugar de encontro.</p><p>Por isso, nossas experiências combinam gastronomia, cultura e participação para criar momentos em que as pessoas possam cozinhar, comer, descobrir, conversar e compartilhar, indo além de um simples treinamento empresarial.</p></div><div class="fo r" style="--c:var(--y)"><img loading="lazy" decoding="async" src="assets/home/emp-cultura-conversa.webp" alt="Experiência cultural e gastronômica em torno da mesa" style="object-position:50% 50%"></div></div></section>
+<section class="tb sec"><div class="w du"><div class="fo " style="--c:var(--g)"><img loading="lazy" decoding="async" src="assets/home/emp-oficina-mesa.webp" alt="Participantes preparando massa juntos" style="object-position:50% 50%"></div><div><h2>Team building à mesa</h2><p>Cozinhar juntos exige organização, escuta, divisão de tarefas, improviso e colaboração.</p><p>Em algumas de nossas experiências, os participantes deixam de ser apenas convidados e passam a construir juntos aquilo que depois será colocado à mesa.</p><p>É uma maneira leve e espontânea de trabalhar relações de equipe enquanto todos compartilham uma experiência gastronômica e cultural.</p></div></div></section>
+<section class="fm sec"><div class="w"><div class="hd"><h2>Escolha um caminho</h2><p>Podemos adaptar diferentes experiências da Paulistânia Desvairada ao perfil e aos objetivos de cada grupo. Entre elas:</p></div><div class="cs">
+<article><img loading="lazy" decoding="async" src="assets/home/serie-cozinhando.webp" alt="Participantes preparando massas coloridas" style="object-position:50% 46%"><h3 class="pl" style="--r:-2deg"><b>Cozinhando Juntos</b></h3><p>Uma experiência especialmente interessante para team building. O grupo participa do preparo e, ao final, todos se sentam à mesa para comer aquilo que construíram juntos.</p></article>
+<article><img loading="lazy" decoding="async" src="assets/home/decameron.webp" alt="Livro Decameron entre frutas e ingredientes" style="object-position:78% 50%"><h3 class="pl" style="--r:1.5deg"><b>Devorando os Grandes Clássicos</b></h3><p>Assim como o Cozinhando Juntos, essa oficina envolve a construção de um prato, mas relacionado a uma obra literária. Excelente para trabalhar as conexões e discutir ideias.</p></article>
+<article><img loading="lazy" decoding="async" src="assets/home/exp-meles-fermentacao.webp" alt="Oficina em grupo com projeção no salão" style="object-position:50% 50%"><h3 class="pl" style="--r:-1.5deg"><b>Oficina Comestível</b></h3><p>Um ingrediente, uma história e muitas descobertas. Oficinas que aproximam os participantes de ingredientes, produtores, técnicas e saberes ligados à alimentação.</p></article>
+<article><img loading="lazy" decoding="async" src="assets/home/serie-banquete.webp" alt="Grupo reunido em volta da mesa de O Banquete" style="object-position:50% 50%"><h3 class="pl" style="--r:2deg"><b>O Banquete</b></h3><p>Uma mesa, comida e uma boa questão contemporânea para debater. Uma experiência inspirada na tradição dos banquetes como espaços de convivência, reflexão e troca de ideias. Mais do que uma palestra para empresa: conteúdo importante para refletir, com comida!</p></article>
+<article><img loading="lazy" decoding="async" src="assets/home/emp-confraternizacao.webp" alt="Participantes em oficina gastronômica" style="object-position:50% 60%"><h3 class="pl" style="--r:-2deg"><b>Sob Medida</b></h3><p>Também podemos desenvolver uma proposta a partir de um tema, objetivo ou ocasião específica da empresa.</p></article>
 </div></div></section>
-<section class="white"><div class="wrap gallery"><img alt="Participantes em oficina gastronômica" src="assets/empresas-confraternizacao.jpg"/><div class="stack"><img alt="Participantes cozinhando em grupo" src="assets/empresas-maos-massa.jpg"/><img alt="Grupo em atividade culinária" src="assets/empresas-cozinha-grupo.jpg"/></div></div></section>
-<section class="gold"><div class="wrap grid2"><div><div class="eyebrow" style="color:#5a3511">Personalização</div><h2>Cada grupo é um grupo</h2><p style="font-size:18px;line-height:1.65">Número de participantes, duração, grau de participação, menu e dinâmica podem ser ajustados de acordo com a ocasião.</p><p style="font-size:18px;line-height:1.65">A partir das informações sobre sua empresa e sobre o encontro que você imagina, nossa equipe sugere o formato que melhor se adapta ao grupo e prepara uma proposta.</p><p class="process">Você conta o que imagina → pensamos a experiência → ajustamos formato e menu → enviamos a proposta.</p></div><img alt="Experiência à mesa com conteúdo cultural" class="photo short" src="assets/empresas-aprender-cozinha.jpg"/></div></section>
-<section class="dark"><div class="wrap grid2"><img alt="Participantes preparando massa em conjunto" class="photo short" src="assets/empresas-conteudo-mesa.jpg"/><blockquote class="quote">“A mesa pode ser lugar de trabalho, descoberta, celebração e conversa — sem deixar de ser uma boa mesa.”</blockquote></div></section>
-<section class="form-photo"><div class="wrap"><img alt="Participantes abrindo massas coloridas em uma experiência da Paulistânia Desvairada" decoding="async" loading="lazy" src="assets/empresas-massa-colorida.jpg"/></div></section><section class="white" id="formulario"><div class="wrap formwrap"><div class="eyebrow">Vamos conversar</div><h2>Conte para nós sobre seu evento</h2>
+<section class="cd sec"><div class="w"><div class="du"><div><h2>Cada grupo é um grupo</h2><p>Número de participantes, duração, grau de participação, menu e dinâmica podem ser ajustados de acordo com a ocasião.</p><p>A partir das informações sobre sua empresa e sobre o encontro que você imagina, nossa equipe sugere o formato que melhor se adapta ao grupo e prepara uma proposta.</p></div><div class="fo r" style="--c:var(--o)"><img loading="lazy" decoding="async" src="assets/home/emp-aprender-cozinha.webp" alt="Experiência à mesa com conteúdo cultural" style="object-position:50% 70%"></div></div><ol><li>Você conta o que imagina</li><li>Pensamos a experiência</li><li>Ajustamos formato e menu</li><li>Enviamos a proposta</li></ol></div></section>
+<section class="fx" aria-label="Fotos de encontros"><img loading="lazy" decoding="async" src="assets/home/exp-massa-farinha-maos.webp" alt="Mãos abrindo massa com farinha na mesa" style="object-position:50% 50%"><img loading="lazy" decoding="async" src="assets/home/emp-confraternizacao.webp" alt="Participantes em oficina gastronômica" style="object-position:50% 50%"><img loading="lazy" decoding="async" src="assets/home/emp-cozinha-grupo.webp" alt="Grupo em atividade culinária" style="object-position:50% 50%"><img loading="lazy" decoding="async" src="assets/home/exp-massa-coloridas-grupo.webp" alt="Participantes abrindo massas coloridas" style="object-position:50% 50%"></section>
+<section class="ci sec"><div class="w du"><div class="fo " style="--c:var(--o)"><img loading="lazy" decoding="async" src="assets/home/emp-conteudo-mesa.webp" alt="Grupo reunido em mesa longa durante uma oficina" style="object-position:50% 50%"></div><blockquote>“A mesa pode ser lugar de trabalho, descoberta, celebração e conversa, sem deixar de ser uma boa mesa.”</blockquote></div></section>
+<section class="fr sec" id="formulario"><div class="w"><aside><h2>Conte para nós sobre seu evento</h2><img loading="lazy" decoding="async" src="assets/home/emp-massa-colorida.webp" alt="Participantes abrindo massas coloridas em uma experiência da Paulistânia Desvairada" style="object-position:50% 48%"></aside>
 <form id="empresaForm">
-<div class="formsec"><h3>Sobre você</h3><div class="formgrid">
-<div class="field"><label>Nome e sobrenome *</label><input autocomplete="name" name="nome" required="required"/></div><div class="field"><label>Empresa / organização *</label><input name="empresa" required="required"/></div>
-<div class="field"><label>Cargo ou área</label><input name="cargo"/></div><div class="field"><label>E-mail corporativo *</label><input autocomplete="email" name="email" required="required" type="email"/></div>
-<div class="field full"><label>WhatsApp / telefone *</label><input autocomplete="tel" name="telefone" required="required"/></div></div></div>
-<div class="formsec"><h3>Sobre o encontro</h3><div class="formgrid">
-<div class="field"><label>Qual tipo de encontro você está planejando? *</label><select name="tipo" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Team building</option><option>Confraternização</option><option>Integração de equipe</option><option>Encontro de liderança</option><option>Celebração / data especial</option><option>Relacionamento com clientes ou parceiros</option><option>Treinamento / encontro de trabalho</option><option>Outro</option></select></div>
-<div class="field"><label>Quantas pessoas aproximadamente? *</label><select name="pessoas" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Até 10</option><option>11 a 20</option><option>21 a 30</option><option>31 a 50</option><option>Mais de 50</option><option>Ainda não sabemos</option></select></div>
-<div class="field"><label>Já existe uma data? *</label><select name="data_status" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Sim</option><option>Temos algumas possibilidades</option><option>Ainda não</option></select></div>
-<div class="field"><label>Data ou período desejado</label><input name="periodo"/></div>
-<div class="field"><label>Qual período seria melhor?</label><select name="turno"><option>Manhã</option><option>Almoço</option><option>Tarde</option><option>Noite</option><option>A definir</option></select></div>
-<div class="field"><label>Quanto tempo vocês imaginam?</label><select name="duracao"><option>Até 2 horas</option><option>Cerca de 3 horas</option><option>Meio período</option><option>Ainda não sabemos</option></select></div>
-</div></div>
-<div class="formsec"><h3>O que vocês procuram?</h3><div class="formgrid">
-<div class="field"><label>Qual é o principal objetivo desse encontro? *</label><select name="objetivo" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Aproximar e integrar a equipe</option><option>Promover colaboração / team building</option><option>Celebrar uma conquista ou ocasião</option><option>Proporcionar uma experiência cultural</option><option>Receber clientes ou parceiros</option><option>Simplesmente passar um bom momento juntos</option><option>Outro</option></select></div>
-<div class="field"><label>Que tipo de experiência mais interessa?</label><select name="interesse"><option>Cozinhar juntos</option><option>Comer e conversar</option><option>Conhecer ingredientes e produtores</option><option>Gastronomia + literatura/cultura</option><option>Uma experiência criada especialmente para nós</option><option>Ainda não sabemos — queremos uma sugestão</option></select></div>
-<div class="field full"><label>Existe algum tema, questão ou ideia que gostariam de trabalhar?</label><textarea name="tema"></textarea></div>
-</div></div>
-<div class="formsec"><h3>Para pensarmos a proposta</h3><div class="formgrid">
-<div class="field full"><label>Existe uma faixa de investimento prevista para o evento?</label><select name="investimento"><option>Até R$ 2.500</option><option>R$ 2.500 a R$ 5.000</option><option>R$ 5.000 a R$ 8.000</option><option>Acima de R$ 8.000</option><option>Ainda não temos um orçamento definido</option></select></div>
-<div class="field"><label>Há alguma necessidade alimentar que já devemos considerar?</label><textarea name="alimentar"></textarea></div>
-<div class="field"><label>Há alguma necessidade específica de acessibilidade ou estrutura?</label><textarea name="acessibilidade"></textarea></div>
-<div class="field full"><label>Quer nos contar mais alguma coisa sobre o grupo ou sobre o encontro?</label><textarea name="mais"></textarea></div>
-</div></div>
-<button class="btn" id="empresaSubmit" type="submit">Enviar e pensar nossa experiência</button><div aria-live="polite" class="form-status" id="empresaStatus" role="status"></div>
+<fieldset class="formsec"><legend>Sobre você</legend><div class="formgrid">
+<div class="field"><label for="e-nome">Nome e sobrenome *</label><input id="e-nome" autocomplete="name" name="nome" required="required"/></div><div class="field"><label for="e-empresa">Empresa / organização *</label><input id="e-empresa" name="empresa" required="required"/></div>
+<div class="field"><label for="e-cargo">Cargo ou área</label><input id="e-cargo" name="cargo"/></div><div class="field"><label for="e-email">E-mail corporativo *</label><input id="e-email" autocomplete="email" name="email" required="required" type="email"/></div>
+<div class="field full"><label for="e-telefone">WhatsApp / telefone *</label><input id="e-telefone" autocomplete="tel" name="telefone" required="required" type="tel"/></div></div></fieldset>
+<fieldset class="formsec"><legend>Sobre o encontro</legend><div class="formgrid">
+<div class="field"><label for="e-tipo">Qual tipo de encontro você está planejando? *</label><select id="e-tipo" name="tipo" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Team building</option><option>Confraternização</option><option>Integração de equipe</option><option>Encontro de liderança</option><option>Celebração / data especial</option><option>Relacionamento com clientes ou parceiros</option><option>Treinamento / encontro de trabalho</option><option>Outro</option></select></div>
+<div class="field"><label for="e-pessoas">Quantas pessoas aproximadamente? *</label><select id="e-pessoas" name="pessoas" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Até 10</option><option>11 a 20</option><option>21 a 30</option><option>31 a 50</option><option>Mais de 50</option><option>Ainda não sabemos</option></select></div>
+<div class="field"><label for="e-data_status">Já existe uma data? *</label><select id="e-data_status" name="data_status" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Sim</option><option>Temos algumas possibilidades</option><option>Ainda não</option></select></div>
+<div class="field"><label for="e-periodo">Data ou período desejado</label><input id="e-periodo" name="periodo"/></div>
+<div class="field"><label for="e-turno">Qual período seria melhor?</label><select id="e-turno" name="turno"><option>Manhã</option><option>Almoço</option><option>Tarde</option><option>Noite</option><option>A definir</option></select></div>
+<div class="field"><label for="e-duracao">Quanto tempo vocês imaginam?</label><select id="e-duracao" name="duracao"><option>Até 2 horas</option><option>Cerca de 3 horas</option><option>Meio período</option><option>Ainda não sabemos</option></select></div>
+</div></fieldset>
+<fieldset class="formsec"><legend>O que vocês procuram?</legend><div class="formgrid">
+<div class="field"><label for="e-objetivo">Qual é o principal objetivo desse encontro? *</label><select id="e-objetivo" name="objetivo" required="required"><option disabled="disabled" selected="selected" value="">Selecione</option><option>Aproximar e integrar a equipe</option><option>Promover colaboração / team building</option><option>Celebrar uma conquista ou ocasião</option><option>Proporcionar uma experiência cultural</option><option>Receber clientes ou parceiros</option><option>Simplesmente passar um bom momento juntos</option><option>Outro</option></select></div>
+<div class="field"><label for="e-interesse">Que tipo de experiência mais interessa?</label><select id="e-interesse" name="interesse"><option>Cozinhar juntos</option><option>Comer e conversar</option><option>Conhecer ingredientes e produtores</option><option>Gastronomia + literatura/cultura</option><option>Uma experiência criada especialmente para nós</option><option>Ainda não sabemos — queremos uma sugestão</option></select></div>
+<div class="field full"><label for="e-tema">Existe algum tema, questão ou ideia que gostariam de trabalhar?</label><textarea id="e-tema" name="tema"></textarea></div>
+</div></fieldset>
+<fieldset class="formsec"><legend>Para pensarmos a proposta</legend><div class="formgrid">
+<div class="field full"><label for="e-investimento">Existe uma faixa de investimento prevista para o evento?</label><select id="e-investimento" name="investimento"><option>Até R$ 2.500</option><option>R$ 2.500 a R$ 5.000</option><option>R$ 5.000 a R$ 8.000</option><option>Acima de R$ 8.000</option><option>Ainda não temos um orçamento definido</option></select></div>
+<div class="field"><label for="e-alimentar">Há alguma necessidade alimentar que já devemos considerar?</label><textarea id="e-alimentar" name="alimentar"></textarea></div>
+<div class="field"><label for="e-acessibilidade">Há alguma necessidade específica de acessibilidade ou estrutura?</label><textarea id="e-acessibilidade" name="acessibilidade"></textarea></div>
+<div class="field full"><label for="e-mais">Quer nos contar mais alguma coisa sobre o grupo ou sobre o encontro?</label><textarea id="e-mais" name="mais"></textarea></div>
+</div></fieldset>
+<button class="bt" id="empresaSubmit" type="submit">Enviar e pensar nossa experiência</button><div aria-live="polite" class="form-status" id="empresaStatus" role="status"></div>
 </form></div></section>
 </main>
-<footer><div class="wrap">© 2026 Paulistânia Desvairada · <a href="/palestras/">Procura uma palestra? Conheça as palestras de Thiago Villela Basile</a> · E-mail: [a definir] · WhatsApp: [a definir]</div></footer>
+<footer id="contato"><div class="w"><div><div class="f">Paulistânia<br>Desvairada</div><p>© 2026</p></div>
+<div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jo%C3%A3o+Leone%2C+51%2C+Campinas%2C+SP" target="_blank" rel="noopener">Rua João Leone, 51<br>Sousas, Campinas</a><a href="/palestras/">Palestras de Thiago Villela Basile</a></div>
+<div><a href="https://wa.me/5511971799889" target="_blank" rel="noopener">WhatsApp (11) 97179-9889</a><a href="mailto:paulistaniadesvairada@gmail.com">paulistaniadesvairada<wbr>@gmail.com</a><a href="https://www.instagram.com/paulistaniadesvairada/" target="_blank" rel="noopener">@paulistaniadesvairada</a></div>
+<div><a href="perguntas-frequentes.html">Perguntas frequentes</a><a href="politica-de-compras.html">Política de compras</a><a href="contato.html">Contato</a></div></div></footer>
+<script>
+(function(){
+  const $=id=>document.getElementById(id),menu=$('menu'),abrir=$('abrirMenu');
+  abrir.addEventListener('click',()=>{const on=menu.classList.toggle('open');abrir.setAttribute('aria-expanded',on);abrir.setAttribute('aria-label',on?'Fechar menu':'Abrir menu')});
+  // Leva só à agenda: não deixa a medição contar este clique como início de compra.
+  $('irAgenda').addEventListener('click',e=>e.stopPropagation());
+})();
+</script>
 <script>
 (function(){
   const APPS_SCRIPT_SITE = "https://script.google.com/macros/s/AKfycbx-MNgoT6LdavOZ9CiY4MnoBAYWab8KUnQAQVdGggbZOXaKkqOa4FpTVwhurwIGgp1aHQ/exec";
@@ -111,4 +213,7 @@ footer{padding:38px 0;background:#15120f;color:#eee;font:700 11px Arial,sans-ser
     }
   });
 })();
-</script></body><script src="assets/chatbot-data.js"></script><script src="assets/chatbot.js"></script></html>
+</script>
+<script src="assets/chatbot-data.js"></script><script src="assets/chatbot.js"></script>
+</body>
+</html>

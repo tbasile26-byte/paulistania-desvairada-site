@@ -1,25 +1,63 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cozinha, Cultura e Arte | Tio Dinho + Paulistânia Desvairada</title>
 <meta name="description" content="Um endereço, dois projetos: Tio Dinho — Cozinha Caipira Contemporânea e Paulistânia Desvairada — experiências que aproximam comida, cultura, arte e conversa.">
-<meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#171210">
+<meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#eeedea">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@300;400;500;600&family=Libre+Franklin:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#171210;--paper:#efe6d8;--gold:#c39a57}*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--paper);font-family:"Libre Franklin",Arial,sans-serif}a{color:inherit;text-decoration:none}
-.topbar{position:absolute;z-index:10;left:0;right:0;top:0;padding:18px 34px;display:flex;justify-content:space-between}.name{font-family:"Antonio";text-transform:uppercase;letter-spacing:.16em;font-size:13px}.place{font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-.hero{position:relative;min-height:24vh;display:flex;align-items:flex-end;padding:70px 5vw 22px;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#211b18 0%,#100d0b 100%)}
-.hero-copy{position:relative;z-index:2;max-width:900px}.eyebrow,.tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}h1,h2{font-family:"Antonio";font-weight:400;margin:0;text-transform:uppercase;line-height:.93}h1{font-size:clamp(40px,5.5vw,74px)}.hero p{font-size:14px;line-height:1.45;max-width:680px;color:#eadfce;margin:9px 0 0}
-.choices{display:grid;grid-template-columns:repeat(3,1fr);min-height:71vh}.choice{position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:38px 3vw;isolation:isolate}.choice:before{content:"";position:absolute;inset:0;z-index:-2;transition:.7s;transform:scale(1.01)}.choice:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.82))}.choice:hover:before{transform:scale(1.045)}
-.tio:before{background:url("tiodinho/assets/almoco-janela.webp") center/cover no-repeat}.paul:before{background:url("assets/hero-maos-massa.jpg") center/cover no-repeat}.talks{width:100%;min-height:0}.talks:before{background:linear-gradient(90deg,rgba(0,0,0,.84),rgba(0,0,0,.05)),url("palestras/assets/portal-palestras-flip-2026.png") center/cover no-repeat}.choice h2{font-size:clamp(38px,4vw,62px)}.choice p{font-size:14px;line-height:1.5;color:#f0e8dc;max-width:540px}.link{display:inline-block;text-transform:uppercase;letter-spacing:.12em;font-size:11px;border-bottom:1px solid #ddd;padding-bottom:7px}
-footer{min-height:5vh;padding:12px 34px;display:flex;justify-content:space-between;background:#100d0b;color:#aa9f91;font-size:10px;text-transform:uppercase}
-@media(max-width:760px){.place{display:none}.topbar{padding:16px 22px}.hero{min-height:26vh;padding:64px 22px 20px}.hero p{font-size:13px}.choices{grid-template-columns:1fr;min-height:auto}.choice,.talks{min-height:52vh;padding:30px 22px}footer{flex-direction:column;gap:6px;padding:14px 22px}}
+@font-face{font-family:BC;font-display:swap;font-weight:800;src:url(paulistaniadesvairada/assets/fonts/barlow-condensed-latin-800-normal.woff2)}
+:root{--ink:#1a1817;--n:#eeedea;--wine:#4a1518;--gold:#dfc07f;--y:#f7b52c;--p:clamp(22px,3vw,44px)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--n);color:var(--ink);font:17px/1.5 "Libre Franklin",Arial,sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}h1,h2,h3,p{margin:0;font-weight:400}
+h1,h2,h3{font-family:Antonio,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:1.08;text-wrap:balance}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:48px;padding:24px var(--p) 26px}
+h1{font-size:clamp(44px,5.6vw,92px);white-space:nowrap}.top p{max-width:390px;font-size:18px}
+.casas{display:grid;grid-template-columns:repeat(3,1fr)}
+.casa{display:flex;flex-direction:column}.foto{aspect-ratio:6/5;overflow:hidden;position:relative}.foto svg{display:block;width:100%;height:100%}
+.txt{padding:24px var(--p) 32px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.casa h2{font-size:clamp(40px,3.9vw,64px)}.casa p{margin:12px 0 24px;max-width:27em}
+.bt{display:inline-block;margin-top:auto;padding:14px 22px;font-weight:600;font-size:17px;line-height:1.2}
+.at{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:18px}.at a{padding:5px 0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}.at a:hover{text-decoration-thickness:3px}
+.tio{background:var(--wine);color:#f6eadb}.tio .foto{margin:var(--p) var(--p) 0;aspect-ratio:auto;height:calc(100vw/3*5/6 - var(--p));--c:22px;clip-path:polygon(var(--c) 0,calc(100% - var(--c)) 0,100% var(--c),100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,var(--c) 100%,0 calc(100% - var(--c)),0 var(--c))}
+.tio h2{color:var(--gold)}.tio .bt{background:var(--gold);color:#2b0c0e}
+.paul{background:var(--y)}.paul h2{font:800 clamp(44px,4.4vw,74px)/.92 BC,"Arial Narrow",sans-serif}.paul .bt{background:var(--ink);color:#fff}
+.pal{background:#0d0c0c;color:#eceae6}.pal .bt{border:1px solid #cdb98d;color:#ecd9ae}
+.dat{padding:76px var(--p) 80px;max-width:1440px;margin:auto;display:grid;grid-template-columns:1fr 2fr;gap:40px var(--p)}
+.dat h2,.end h2{font-size:clamp(34px,3.3vw,52px)}
+.dat ul{list-style:none;margin:0;padding:0}.dat li a{display:grid;grid-template-columns:132px 1fr auto;gap:24px;align-items:center;padding:20px 0;border-top:1px solid #bdbab4}.dat ul{border-bottom:1px solid #bdbab4}
+.d{font:400 38px/1.1 Antonio,"Arial Narrow",sans-serif;text-transform:uppercase;white-space:nowrap}.dat b{display:block;font-size:21px;font-weight:700;line-height:1.3}.dat li a:hover b{text-decoration:underline;text-underline-offset:5px}
+.sel{font-size:15px;padding:6px 12px;font-weight:600}.s1{background:var(--y)}.s2{background:var(--wine);color:#f6eadb}
+.liv{background:#26110f;color:#f1e4d6;display:grid;grid-template-columns:1fr 1fr}.liv .im{height:500px}.liv .im img{object-position:50% 82%}
+.liv>div:last-child{padding:56px var(--p);align-self:center}.liv h2{font-size:clamp(60px,7vw,110px);color:#a5d6d1}.liv p{font-size:20px;max-width:25em;margin:14px 0 28px}.liv .bt{background:#a5d6d1;color:#12211f}
+[hidden]{display:none!important}.end{display:grid;grid-template-columns:1fr 1fr}.end .im{height:520px;order:2}.end .im img{object-position:50% 78%}.end>div:first-child{padding:64px var(--p);align-self:center}
+.end p{margin:18px 0 0;font-size:19px}.end .at{font-size:18px;margin-top:22px}
+footer{padding:22px var(--p);background:var(--ink);color:#cfcac3;font-size:15px}
+@media(max-width:900px){.top{display:block;padding:26px 22px 28px}h1{font-size:clamp(30px,10.2vw,64px)}.top p{margin-top:12px;font-size:17px}.casas,.dat,.liv,.end{grid-template-columns:1fr}.foto{aspect-ratio:6/4.4}.tio .foto{height:62vw;margin:22px 22px 0}.casa h2{font-size:46px}.paul h2{font-size:54px}.txt{padding:22px 22px 34px}.dat{padding:52px 22px 56px;gap:24px}.dat li a{grid-template-columns:92px 1fr;gap:4px 16px}.d{font-size:28px;grid-row:span 2}.sel{justify-self:start}.liv .im,.end .im{height:330px}.end .im{order:0}.end>div:first-child,.liv>div:last-child{padding:40px 22px 46px}}
+@media(prefers-reduced-motion:no-preference){.casa .foto img,.casa image{transition:transform .6s}.casa:hover .foto img{transform:scale(1.03)}}
 </style></head><body>
-<main><section class="hero"><div class="hero-copy"><h1>Cozinha. Cultura. Arte.</h1><p>Restaurante, experiências culturais e palestras se encontram aqui. Escolha por onde começar.</p></div></section>
-<section class="choices">
-<a class="choice tio" href="tiodinho/"><div><div class="tag">Restaurante</div><h2>Tio Dinho</h2><p>Cozinha Caipira Contemporânea. Cardápio da estação, PF do dia, Menu degustação harmonizado com literatura e reservas.</p><span class="link">Entrar no Tio Dinho →</span></div></a>
-<a class="choice paul" href="paulistaniadesvairada/"><div><div class="tag">Experiências culturais-gastronômicas</div><h2>Paulistânia<br>Desvairada</h2><p>Comida, cultura, arte e conversa em experiências intimistas que aproximam literatura, cinema, teatro, cursos, oficinas e encontros à mesa.</p><span class="link">Entrar na Paulistânia →</span></div></a>
-<a class="choice talks" href="palestras/"><div><div class="tag">Empresas e instituições</div><h2>Palestras</h2><p>Literatura e Gastronomia para empresas e instituições.</p><span class="link">Conhecer as palestras →</span></div></a>
-</section></main>
-<footer><span>Rua João Leone, 51 · Sousas · Campinas — SP</span><span>© 2026 Cozinha, Cultura e Arte</span></footer>
+<header class="top"><h1>Cozinha. Cultura. Arte.</h1><p>Restaurante, experiências culturais e palestras se encontram aqui. Escolha por onde começar.</p></header>
+<main><section class="casas">
+<article class="casa tio"><a class="foto" href="tiodinho/" tabindex="-1" aria-hidden="true"><img src="tiodinho/assets/folha-fogo.webp" alt="" style="object-position:50% 42%"></a><div class="txt"><h2><a href="tiodinho/">Tio Dinho</a></h2><p>Restaurante de cozinha caipira contemporânea, com PF do dia, cardápio da estação e menu degustação harmonizado com literatura.</p><a class="bt" href="tiodinho/">Entrar no Tio Dinho</a><div class="at"><a href="tiodinho/cardapio.html">Cardápio</a><a href="tiodinho/reservar-almoco.html">Reservar almoço</a></div></div></article>
+<article class="casa paul"><a class="foto" href="paulistaniadesvairada/" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice">
+<path fill="#174a6b" d="M0 -100L-120 0L0 100z"/><path fill="#123c58" d="M0 -100L120 0L0 100z"/><path fill="#fbf7ee" d="M240 -100L120 0L240 100z"/><path fill="#e4dfd3" d="M240 -100L360 0L240 100z"/><path fill="#1f6b43" d="M480 -100L360 0L480 100z"/><path fill="#195837" d="M480 -100L600 0L480 100z"/><path fill="#f04b23" d="M120 0L0 100L120 200z"/><path fill="#d83f1c" d="M120 0L240 100L120 200z"/><path fill="#1a1817" d="M360 0L240 100L360 200z"/><path fill="#0f0e0d" d="M360 0L480 100L360 200z"/><path fill="#1f6b43" d="M0 100L-120 200L0 300z"/><path fill="#195837" d="M0 100L120 200L0 300z"/><path fill="#f04b23" d="M480 100L360 200L480 300z"/><path fill="#d83f1c" d="M480 100L600 200L480 300z"/><path fill="#1a1817" d="M120 200L0 300L120 400z"/><path fill="#0f0e0d" d="M120 200L240 300L120 400z"/><path fill="#174a6b" d="M360 200L240 300L360 400z"/><path fill="#123c58" d="M360 200L480 300L360 400z"/><path fill="#f04b23" d="M0 300L-120 400L0 500z"/><path fill="#d83f1c" d="M0 300L120 400L0 500z"/><path fill="#fbf7ee" d="M240 300L120 400L240 500z"/><path fill="#e4dfd3" d="M240 300L360 400L240 500z"/><path fill="#1f6b43" d="M480 300L360 400L480 500z"/><path fill="#195837" d="M480 300L600 400L480 500z"/><clipPath id="d"><path d="M240 0L480 200L240 400L0 200z"/></clipPath><g clip-path="url(#d)"><image href="paulistaniadesvairada/assets/home/topo-maos-na-massa-2.webp" x="0" y="-150" width="480" height="670" preserveAspectRatio="xMidYMid slice"/></g></svg></a><div class="txt"><h2><a href="paulistaniadesvairada/">Paulistânia Desvairada</a></h2><p>Experiências intimistas que misturam comida, literatura, cinema, teatro e conversa.</p><a class="bt" href="paulistaniadesvairada/">Entrar na Paulistânia</a><div class="at"><a href="paulistaniadesvairada/agenda.html">Agenda</a><a href="paulistaniadesvairada/empresas.html">Para empresas</a></div></div></article>
+<article class="casa pal"><a class="foto" href="palestras/" tabindex="-1" aria-hidden="true"><img src="palestras/assets/hero-parlapatoes-abril-2026.jpg" alt="" style="object-position:50% 88%"></a><div class="txt"><h2><a href="palestras/">Palestras</a></h2><p>Literatura e gastronomia para empresas e instituições, com Thiago Villela Basile, chef de cozinha e doutor em Letras.</p><a class="bt" href="palestras/">Conhecer as palestras</a><div class="at"><a href="palestras/contato/">Solicitar proposta</a></div></div></article>
+</section>
+<section class="dat" id="datas"><h2>Próximas datas</h2><ul>
+<!-- Evento novo: copiar um <li>, em ordem de data. O script mostra os 3 próximos e esconde os que passaram. -->
+<li data-date="2027-01-21"><a href="paulistaniadesvairada/oficina-comestivel-meles-nativos-12-novembro.html"><time class="d" datetime="2027-01-21">21 jan</time><span><b>Meles Nativos</b>Oficina Comestível, quinta às&nbsp;19h</span><span class="sel s1">Paulistânia Desvairada</span></a></li>
+<li data-date="2027-01-22"><a href="tiodinho/baile-de-mascaras.html"><time class="d" datetime="2027-01-22">22 jan</time><span><b>Baile de Máscaras</b>Menu degustação harmonizado com literatura, sexta às&nbsp;19h</span><span class="sel s2">Tio Dinho</span></a></li>
+<li data-date="2027-01-26"><a href="paulistaniadesvairada/cozinhando-juntos-massa-26-janeiro.html"><time class="d" datetime="2027-01-26">26 jan</time><span><b>Massa</b>Cozinhando Juntos, terça às&nbsp;19h</span><span class="sel s1">Paulistânia Desvairada</span></a></li>
+<li data-date="2027-03-09" hidden><a href="paulistaniadesvairada/o-banquete-amizade-09-marco.html"><time class="d" datetime="2027-03-09">9 mar</time><span><b>Amizade em 2027</b>O Banquete, terça às&nbsp;19h</span><span class="sel s1">Paulistânia Desvairada</span></a></li>
+<li data-date="2027-05-20" hidden><a href="paulistaniadesvairada/devorando-grandes-classicos-decameron-20-maio.html"><time class="d" datetime="2027-05-20">20 mai</time><span><b>Boccaccio, a peste e o prazer</b>Devorando os Grandes Clássicos, quinta às&nbsp;19h</span><span class="sel s1">Paulistânia Desvairada</span></a></li>
+</ul></section>
+<section class="liv"><div class="im"><img loading="lazy" src="a-mesa-assets/10-estande-livros.webp" alt="Exemplares do livro À Mesa em um estande"></div><div><h2>À Mesa</h2><p>O livro de Thiago Villela Basile: texto teatral, ensaio e receitas para um Teatro de Comer.</p><a class="bt" href="a-mesa.html">Conhecer o livro</a></div></section>
+<section class="end"><div><h2>Rua João Leone, 51<br>Sousas, Campinas</h2><p>Almoço no Tio Dinho de terça a sábado, das 11h às 15h.</p><div class="at"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jo%C3%A3o+Leone%2C+51%2C+Campinas%2C+SP">Como chegar</a><a target="_blank" rel="noopener" href="https://wa.me/5511971799889">WhatsApp (11) 97179-9889</a></div></div><div class="im"><img loading="lazy" src="tiodinho/assets/fachada.webp" alt="Fachada da casa em Sousas, sob árvores amarelas"></div></section>
+</main><footer>© 2026 Cozinha, Cultura e Arte</footer>
+<script>
+(function(){var hoje=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),n=0;
+document.querySelectorAll('#datas li').forEach(function(li){li.hidden=li.dataset.date<hoje||++n>3});
+if(!n)document.getElementById('datas').hidden=true})();
+</script>
 <script src="/assets/analytics.js" defer></script>
 </body></html>

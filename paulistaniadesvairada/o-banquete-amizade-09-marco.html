@@ -5,119 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>O Banquete — Amizade em 2027 | Paulistânia Desvairada</title>
 <meta name="description" content="Comida e conversa sobre amizade hoje, entre o curtir e o cuidar. Terça, 9 de março de 2027, às 19h, em Sousas, Campinas. 20 lugares.">
-<style>
-:root{
-  --ink:#111;
-  --muted:#666;
-  --line:#dedbd4;
-  --paper:#fbfaf7;
-  --accent:#e33b16;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-a{text-decoration:none;color:inherit}
-img{max-width:100%;display:block}
-.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
-header{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
-.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{width:122px}
-.navlinks{display:flex;gap:28px;align-items:center;font-size:13px;font-weight:800;text-transform:uppercase}
-.navlinks a:hover{color:var(--accent)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:1.8px solid var(--accent);color:var(--accent);font-weight:900;text-transform:uppercase;letter-spacing:.02em}
-.nav-cta{padding:12px 16px;font-size:12px}
-.btn{background:var(--accent);color:#fff;padding:16px 22px;border-radius:2px}
-.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center;padding:44px 0 30px}
-.eyebrow{font-size:13px;font-weight:900;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px}
-h1{font-family:"Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-size:clamp(54px,6vw,86px);line-height:.9;letter-spacing:-.03em;margin:0 0 20px}
-.lead{font-family:Georgia,serif;font-size:clamp(22px,2.4vw,33px);line-height:1.18;margin:0 0 22px;max-width:760px}
-.intro{font-size:18px;line-height:1.62;max-width:760px}
-.meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 18px}
-.pill{border:1px solid #cfcac0;padding:10px 12px;font-weight:800;font-size:13px;background:#fff}
-.price{font-size:28px;font-weight:900;margin:8px 0 18px}
-.hero-media{background:#efeae2;display:flex;align-items:center;justify-content:center}
-.hero-media img{width:100%;height:auto;max-height:620px;object-fit:contain}
-.notice{margin:22px 0 0;border-left:4px solid var(--accent);padding:14px 16px;background:#fff;font-size:14px;line-height:1.45}
-section{padding:62px 0;border-top:1px solid var(--line)}
-.section-kicker{font-size:12px;font-weight:900;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
-h2{font-family:"Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-size:clamp(36px,5vw,66px);line-height:.95;margin:0 0 24px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);padding:22px;min-height:245px}
-.card h3{margin:0 0 10px;font-size:20px}
-.card p{margin:0;line-height:1.55;color:#333}
-.story{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
-.story-copy p{font-family:Georgia,serif;font-size:20px;line-height:1.65;margin:0 0 18px}
-.pull{font-size:30px!important;line-height:1.23!important;font-weight:700}
-.story-images{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.story-images img{width:100%;height:auto;max-height:430px;object-fit:contain;background:#efeae2}
-.quote-band{background:#111;color:#fff;border-top:0;padding:72px 0}
-.quote-band blockquote{font-family:Georgia,serif;font-size:clamp(32px,5vw,60px);line-height:1.08;margin:0;max-width:1000px}
-.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);background:#fff}
-.step{padding:24px;border-right:1px solid var(--line)}
-.step:last-child{border-right:0}
-.step strong{display:block;color:var(--accent);font-size:12px;text-transform:uppercase;margin-bottom:8px}
-.fit{display:grid;grid-template-columns:1.1fr .9fr;gap:38px}
-.fit ul{margin:0;padding-left:20px;font-size:18px;line-height:1.7}
-.info-box{background:#111;color:#fff;padding:28px}
-.info-box h3{font-size:26px;margin:0 0 16px}
-.info-box p{margin:8px 0;line-height:1.5}
-.producer{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:center;background:#fff;border:1px solid var(--line);padding:18px}
-.producer img{width:100%;height:auto;max-height:520px;object-fit:contain;background:#efeae2}
-.producer h3{font-size:32px;margin:0 0 12px}
-.pull em,.story-copy em{font-style:italic}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#efeae2}
-.story-images.stack{grid-template-columns:1fr}
-.quote-band blockquote em{font-style:italic}
-.producer p{font-size:18px;line-height:1.6;margin:0 0 14px}
-.tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.ticket{background:#fff;border:1px solid var(--line);padding:24px}
-.ticket h3{font-size:24px;margin:0 0 6px}
-.ticket .ticket-price{font-size:36px;font-weight:900;margin:6px 0 14px}
-.ticket p{line-height:1.55;color:#333}
-.ticket .btn{width:100%;margin-top:14px}
-.ticket.moderado{border:2px solid var(--accent)}
-.ticket.incentivo{border-top:4px solid #1e5f8a}
-.ticket.minimo{border-top:4px solid #d54b19}
-.buy-note{margin-top:18px;font-size:14px;line-height:1.55;color:#444}
-.faq details{border-top:1px solid var(--line);padding:18px 0}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{font-weight:800;cursor:pointer}
-.faq p{line-height:1.55;color:#333}
-footer{padding:36px 0 92px}
-.footerline{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;text-transform:uppercase;font-weight:700}
-.sticky-buy{display:none}
-@media(max-width:1000px){
-  .timeline{grid-template-columns:1fr 1fr}
-}
-@media(max-width:900px){
-  .navlinks{display:none}
-  .nav{height:70px}.logo{width:98px}
-  .hero,.story,.fit,.producer{grid-template-columns:1fr}
-  .hero{padding-top:28px}
-  .hero-media{order:-1}
-  .hero-media img{max-height:500px}
-  .grid4{grid-template-columns:1fr 1fr}
-  .tickets{grid-template-columns:1fr}
-  .timeline{grid-template-columns:1fr}
-  .step{border-right:0;border-bottom:1px solid var(--line)}
-  .step:last-child{border-bottom:0}
-  .sticky-buy{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#111;color:#fff;padding:10px 14px;align-items:center;justify-content:space-between;gap:12px}
-  .sticky-buy .btn{padding:12px 16px;white-space:nowrap}
-  .sticky-buy strong{font-size:14px}
-}
-@media(max-width:620px){
-  .wrap{width:min(100% - 24px,1160px)}
-  h1{font-size:50px}
-  .lead{font-size:24px}
-  .intro{font-size:16px}
-  .gallery{grid-template-columns:1fr 1fr}
-  .grid4,.story-images{grid-template-columns:1fr}
-  section{padding:48px 0}
-  .nav-cta{display:none}
-}
-</style>
-
 <link rel="canonical" href="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/o-banquete-amizade-09-marco.html">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="article">
@@ -132,258 +19,175 @@ footer{padding:36px 0 92px}
 <meta name="twitter:image" content="https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/banquete-amizade-conversa.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Paulistânia Desvairada","url":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/","logo":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/logo.png","email":"paulistaniadesvairada@gmail.com","telephone":"+55 11 97179-9889","sameAs":["https://www.instagram.com/paulistaniadesvairada/"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"O Banquete — Amizade em 2027","startDate":"2027-03-09T19:00:00-03:00","endDate":"2027-03-09T21:30:00-03:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","description":"Comida e conversa sobre amizade hoje, entre o curtir e o cuidar. Terça, 9 de março de 2027, às 19h, em Sousas, Campinas. 20 lugares.","image":["https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/assets/banquete-amizade-conversa.jpg"],"location":{"@type":"Place","name":"Tio Dinho - Cozinha Caipira Contemporânea","address":{"@type":"PostalAddress","streetAddress":"Rua João Leone, 51","addressLocality":"Campinas","addressRegion":"SP","addressCountry":"BR"}},"organizer":{"@type":"Organization","name":"Paulistânia Desvairada","url":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/"},"offers":{"@type":"AggregateOffer","url":"https://www.cozinhaculturaearte.com.br/paulistaniadesvairada/o-banquete-amizade-09-marco.html#comprar","lowPrice":"90","highPrice":"180","offerCount":"3","priceCurrency":"BRL","availability":"https://schema.org/InStock","validFrom":"2026-12-17"},"maximumAttendeeCapacity":20}</script>
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/home/exp-banquete-amizade-mesa-longa.webp" as="image" fetchpriority="high">
+<style>
+@font-face{font-family:BC;font-weight:700;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:BC;font-weight:800;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Lit;font-weight:200 900;font-display:swap;src:url(assets/fonts/literata-latin-wght-normal.woff2) format('woff2')}
+:root{--ink:#161616;--y:#f7b52c;--o:#f04b23;--g:#1f6b43;--b:#174a6b;--w:#fff;--o2:#d23a14}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.55 Lit,Georgia,serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}h1,h2,h3,p{margin:0}
+.w{width:min(1280px,100% - 96px);margin-inline:auto}
+h1,h2,h3,.f{font-family:BC,'Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;line-height:.92}
+h2{font-size:68px;line-height:1;text-wrap:balance}
+.bt{display:inline-block;font:700 20px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase;background:var(--ink);color:#fff;padding:17px 26px 18px;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
+.lk{font:700 20px/1.2 BC,'Arial Narrow',sans-serif;text-transform:uppercase;border-bottom:3px solid var(--o);padding-bottom:3px;display:inline-block}
+/* placa de rua */
+.pl{display:inline-block;background:var(--ink);padding:6px;clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 12px,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px),0 12px)}
+.pl{line-height:1}.pl b{display:block;background:#fbf7ee;color:var(--ink);font:800 25px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase;padding:9px 17px 10px;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 9px),calc(100% - 9px) 100%,9px 100%,0 calc(100% - 9px),0 9px)}
+header{position:sticky;top:0;z-index:20;background:#fff}header .w{display:flex;align-items:center;gap:38px;height:96px}header img{width:88px;height:88px;object-fit:contain}.logo{margin-right:auto}
+.menu{display:flex;gap:38px}.menu a{font:700 20px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase}.mb{display:none}
+.hero{background:var(--y);position:relative;overflow:hidden}
+.hero{--l:max(43.75vw,50vw - 120px)}.hero .w{min-height:690px;padding-block:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;z-index:2}
+h1{font-size:clamp(74px,8.5vw,122px);line-height:.84}.hero p{font-size:20px;line-height:1.5;max-width:min(430px,43.75vw - 70px);margin:26px 0 28px}
+.hero svg{position:absolute;left:var(--l);top:50%;transform:translateY(-50%);width:max(810px,100vw - var(--l));height:auto;min-height:100%}
+.nx{background:var(--ink);color:#fff}.nx .w{display:grid;grid-template-columns:auto auto 1fr auto auto;gap:34px;align-items:center;padding:22px 0}
+.nx .l{font:600 19px/1.1 BC,'Arial Narrow',sans-serif;color:var(--y)}.nx .d{font-size:42px}.nx .t{font-size:32px}.nx .t span{display:block;font:400 16px/1.4 Lit,Georgia,serif;text-transform:none;margin-top:4px}.nx .v{font-size:15px;line-height:1.4}.nx .bt{background:var(--o2)}.nx[hidden]{display:none}
+.sec{padding:92px 0}.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}
+.ag{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.event{display:flex;flex-direction:column;position:relative}.event[hidden]{display:none}.event img{height:350px}
+.dt{position:absolute;left:0;top:0;padding:12px 16px;display:flex;gap:11px;align-items:center;color:#fff;pointer-events:none}.dt.y{background:var(--y);color:var(--ink)}.dt.o{background:var(--o);color:var(--ink)}.dt.g{background:var(--g)}.dt.b{background:var(--b)}
+.dt strong{font:800 66px/.8 BC,'Arial Narrow',sans-serif;padding-bottom:5px}.dt span{font:700 19px/1.05 BC,'Arial Narrow',sans-serif;text-transform:uppercase}
+.event small{font:700 18px/1.1 BC,'Arial Narrow',sans-serif;margin:18px 0 5px}.event h3{font-size:33px}.event p{font-size:16px;line-height:1.5;margin:10px 0 16px}
+.ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:2px solid var(--ink);padding-top:14px}.ft span{font-size:14px;line-height:1.3}.ft b{font:700 21px/1.1 BC,'Arial Narrow',sans-serif;display:block}.event .bt{font-size:18px;padding:14px 18px 15px;background:var(--o2)}
+.vazio{font-size:20px}.vazio a{font-weight:700;text-decoration:underline}
+.ct{background:var(--b);color:#fff}.ct .hd p{max-width:440px}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:46px 22px}.cg img{height:290px}.cg .pl{margin:-32px 0 0 -8px;position:relative;transform:rotate(var(--r))}.cg p{font-size:16px;line-height:1.45;margin-top:12px}
+.bc{display:grid;grid-template-columns:.85fr 1.4fr;gap:60px;align-items:center}.bc p{margin-top:20px}
+.lz{display:grid;grid-template-columns:repeat(3,1fr)}.lz div{aspect-ratio:1/1.32;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:var(--c);color:var(--k,#fff);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 38px}
+.lz .f{font-size:34px}.lz p{font-size:15px;line-height:1.35;margin-top:8px}
+.em{background:var(--o);display:grid;grid-template-columns:1fr 1fr}.em img{height:560px}.em div{padding:0 64px 0 max(48px,calc(50vw - 640px));align-self:center}.em p{margin:22px 0 28px;font-size:18px;max-width:480px}
+.so{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}.so img{height:520px;object-position:60% 40%}.so p{margin:20px 0}
+.md{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.md img{height:250px}.md small{display:block;font:700 18px/1 BC,'Arial Narrow',sans-serif;color:#bd3210;margin:16px 0 6px}.md h3{font-size:27px;line-height:1}
+.lv{background:#f7eedb}.lv .w{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}.lv img{height:430px}.lv p{margin:20px 0 24px}
+.nw{background:var(--g);color:#fff}.nw .w{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}.nw form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.nw input{font:16px/1.2 Lit,Georgia,serif;background:#fff;color:var(--ink);border:0;border-radius:0;padding:19px 18px;width:100%}.nw input::placeholder{color:#5d5d5d;opacity:1}.nw input:first-child{grid-column:1/-1}.nw form small,.nw form p{grid-column:1/-1}#communityBtn{grid-column:1/-1;background:#fff;color:var(--ink);text-align:center}.nw .bt[disabled]{opacity:.6;cursor:wait}.nw .bt{background:var(--y);color:var(--ink);text-align:center;font-size:22px;padding:20px}.nw small{grid-column:1/-1;font-size:14px}.nw p{margin-top:18px}
+.nw .bt{grid-column:1/-1}
+footer{background:var(--ink);color:#fff;padding:54px 0;font-size:16px}footer .w{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}footer .f{font-size:30px}footer a{display:block;margin-bottom:7px}
+.bt{border:0;cursor:pointer}a:hover .pl{--r:0deg}.pl{transition:transform .2s}.bt:hover{filter:brightness(1.12)}h3 a:hover,.md a:hover h3,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}.ct :focus-visible,.nx :focus-visible,.nw :focus-visible,footer :focus-visible{outline-color:var(--y)}.bt:focus-visible{outline-offset:-6px;outline-color:#fff}
+html{scroll-behavior:smooth;scroll-padding-top:96px}.mb{border:0;background:none;padding:11px 7px;cursor:pointer}.mb span{display:block;width:30px;height:4px;background:var(--ink);margin:4px 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pl{transition:none}}
+@media(max-width:1100px){.ag{grid-template-columns:1fr 1fr;row-gap:44px}.cg{grid-template-columns:1fr 1fr}.w{width:calc(100% - 64px)}h2{font-size:56px}.menu{gap:24px}header .w{gap:24px}.em div{padding:40px 32px}.lz div{padding:0 26px}.nx .w{gap:22px}.bc,.so,.lv .w,.nw .w{gap:40px}footer .w{grid-template-columns:1fr 1fr}}
+.nx b{font-weight:inherit}@media(max-width:860px){
+.w{width:calc(100% - 40px)}h2{font-size:48px}header .w{height:76px;gap:14px}header img{width:66px;height:66px}.menu{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:4px 20px 18px;border-bottom:4px solid var(--ink)}.menu.open{display:flex}.menu a{font-size:26px;padding:14px 0;border-bottom:1px solid #ddd}html{scroll-padding-top:76px}header .bt{font-size:18px;padding:13px 17px 14px}.mb{display:block}
+.hero .w{min-height:0;padding:34px 0 0}h1{font-size:min(78px,20vw)}.hero p{max-width:480px;font-size:18px;margin:18px 0 22px}.hero svg{position:static;transform:none;min-height:0;width:125%;height:auto;margin:10px 0 0 -12%;display:block}
+.nx .w{grid-template-columns:auto 1fr;gap:12px 20px}.nx .l,.nx .v{grid-column:1/-1}.nx .bt{grid-column:1/-1;text-align:center}
+.sec{padding:60px 0}.hd{display:block;margin-bottom:28px}.hd .lk,.hd p{margin-top:16px}
+.event img{height:300px}
+.cg{grid-template-columns:1fr 1fr;gap:32px 14px}.cg img{height:190px}.cg .pl b{font-size:19px;padding:7px 10px 8px}.cg .pl{margin-left:-4px;margin-top:-26px;padding:5px}.cg p{font-size:15px}
+.bc,.so,.lv .w,.nw .w{grid-template-columns:1fr;gap:32px}.lz{grid-template-columns:1fr}.em{grid-template-columns:1fr}.em img{height:300px;order:-1}.em div{padding:44px 20px}.so img,.lv img{height:300px}
+footer .w{grid-template-columns:1fr 1fr}footer .w>div:first-child{grid-column:1/-1}}
+@media(max-width:860px){.nx .l br{display:none}.lz{width:100%;gap:14px}.lz div{aspect-ratio:auto;clip-path:none;background:none;color:var(--ink);display:grid;grid-template-columns:46px 1fr;column-gap:16px;text-align:left;padding:0;margin:0!important;justify-content:start}.lz div:before{content:"";grid-row:1/3;width:46px;height:60px;background:var(--c);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}.lz .f{font-size:28px}.lz p{margin-top:3px}footer .w{grid-template-columns:1fr;gap:22px}}
+@media(min-width:861px){.nx .w{grid-template-columns:auto auto auto auto 1fr}.nx .bt{justify-self:start}}
+/* espaço livre à direita para o botão do chat */
+@media(min-width:861px) and (max-width:1700px){.nx .w{padding-right:170px}}
+@media(min-width:861px) and (max-width:1100px){.nx .v{display:none}.nx .w{grid-template-columns:auto auto auto 1fr}}
+@media(min-width:621px) and (max-width:860px){.em img,.so img,.lv img{height:440px}.cg img{height:260px}}
+@media(max-width:620px){.ag,.md{grid-template-columns:1fr;gap:42px}.md{gap:32px}}
+/* Página de experiência */
+.hero h1{font-size:clamp(74px,9.6vw,138px)}.hero .pl{transform:rotate(-2deg);margin:0 0 22px -6px;font-size:0}.hero .pl b{font-size:27px}
+.ft4{background:var(--ink);color:#fff}.ft4 .w{display:grid;grid-template-columns:auto auto auto auto 1fr;gap:20px 38px;padding:26px 0;align-items:center}.ft4 b{font:800 30px/1 BC,'Arial Narrow',sans-serif;text-transform:uppercase;display:block}.ft4 span{font-size:15px;line-height:1.4;display:block;margin-top:5px}.ft4 .bt{background:var(--o2);justify-self:start;white-space:nowrap}
+.in{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}.in img{height:460px}.in p{margin-top:18px}.in h2+p{font-size:20px}
+.ml{background:var(--b);color:#fff}.ml .hd p{max-width:520px}.ml ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr)}.ml li{aspect-ratio:1/1.28;background:var(--y);color:var(--ink);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);display:grid;place-items:center;text-align:center;font:800 31px/.95 BC,'Arial Narrow',sans-serif;text-transform:uppercase}.ml li:nth-child(even){background:#ffd36e}
+.ml .fr{font:800 40px/1.05 BC,'Arial Narrow',sans-serif;text-transform:uppercase;text-align:center;margin-top:44px}
+.cm{display:grid;grid-template-columns:.8fr 1fr;gap:64px;align-items:center}.cm>img{height:680px;object-position:50% 60%}.cm ol{margin:30px 0 0;padding:0;list-style:none;counter-reset:p}.cm li{counter-increment:p;display:grid;grid-template-columns:62px 1fr;column-gap:20px;padding:15px 0;border-top:2px solid var(--ink)}.cm li:before{content:counter(p);grid-row:1/3;width:58px;height:74px;background:var(--y);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);display:grid;place-items:center;font:800 28px/1 BC,'Arial Narrow',sans-serif}.cm h3{font-size:29px;align-self:end}.cm li p{font-size:16px;line-height:1.45;margin-top:4px}
+.gu{background:#f7eedb}.gu .in{grid-template-columns:1fr 1.1fr}
+.tk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.tk article{padding:34px 32px 32px;color:#fff;display:flex;flex-direction:column;align-items:flex-start;clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 22px,100% calc(100% - 22px),calc(100% - 22px) 100%,22px 100%,0 calc(100% - 22px),0 22px)}.tk .o{background:var(--o);color:var(--ink)}.tk .g{background:var(--g)}.tk .b{background:var(--b)}.tk h3{font-size:30px}.tk strong{font:800 92px/.95 BC,'Arial Narrow',sans-serif;margin:8px 0 12px}.tk p{font-size:16px;margin-bottom:24px}.tk .bt{margin-top:auto;align-self:stretch;text-align:center}.tk .g .bt,.tk .b .bt{background:#fff;color:var(--ink)}
+.no{margin-top:26px}
+.pq{display:grid;grid-template-columns:1fr 1fr;gap:72px}.pq ul{margin:26px 0;padding:0;list-style:none}.pq li{padding:9px 0 9px 32px;position:relative}.pq li:before{content:"";position:absolute;left:0;top:14px;width:14px;height:18px;background:var(--o);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}.pq h2{font-size:52px}
+details{border-bottom:2px solid var(--ink)}details:first-of-type{margin-top:26px;border-top:2px solid var(--ink)}summary{font:700 23px/1.2 BC,'Arial Narrow',sans-serif;padding:17px 34px 17px 0;cursor:pointer;list-style:none;position:relative}summary:after{content:"+";position:absolute;right:4px;top:10px;font-size:32px;line-height:1}details[open] summary:after{content:"–"}details p{padding:0 0 18px}
+.ox{background:#f7eedb}.sb{display:none}
+@media(max-width:860px){.hero h1{font-size:min(92px,24vw)}.ft4 .w{grid-template-columns:1fr 1fr;gap:22px 18px}.ft4 b{font-size:27px}.ft4 .bt{grid-column:1/-1;justify-self:stretch;text-align:center}.in,.gu .in,.cm,.pq{grid-template-columns:1fr;gap:32px}.in img{height:290px}.cm>img{height:360px}.ml ul{grid-template-columns:repeat(3,1fr);gap:4px 0}.ml li{font-size:21px}.ml .fr{font-size:30px}.tk{grid-template-columns:1fr}.pq{gap:52px}.pq h2{font-size:44px}
+.sb{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;padding:10px 16px;align-items:center;justify-content:space-between;z-index:30}.sb b{font:700 19px/1.1 BC,'Arial Narrow',sans-serif}.sb .bt{background:var(--o2);font-size:18px;padding:13px 18px 14px}}
+.verde{background:var(--g);color:#fff}.azul{background:var(--b);color:#fff}.laranja{background:var(--o)}
+.verde .w>.bt,.azul .w>.bt{background:#fff;color:var(--ink)}.medio h1{font-size:clamp(68px,8.4vw,120px)}
+.fx .hd p{max-width:520px}.fx .fr{font:800 40px/1.05 BC,'Arial Narrow',sans-serif;text-transform:uppercase;text-align:center;margin-top:44px;text-wrap:balance}
+.fl{display:grid;grid-template-columns:repeat(var(--n),1fr)}.fl img{height:auto;aspect-ratio:1/1.24;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.dez{display:grid;grid-template-columns:repeat(10,1fr)}.dez i{aspect-ratio:1/1.3;background:var(--y);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}.dez i:nth-child(3n+2){background:var(--o)}.dez i:nth-child(3n){background:#fbf7ee}
+.tc{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.tc p{border-top:3px solid;padding-top:16px}
+.md a[hidden],section[hidden]{display:none}.ox small{color:#bd3210}
+#comprar{scroll-margin-top:60px}
+.experiencia-realizada header .bt,.experiencia-realizada .sb{display:none}
+/* espaço livre à direita para o botão do chat */
+@media(min-width:861px) and (max-width:1700px){.ft4 .w{padding-right:170px}}
+@media(min-width:861px) and (max-width:1240px){.ft4 .bt{display:none}.ft4 .w{gap:26px}.ft4 b{font-size:26px}}
+@media(max-width:1100px){.ml li{font-size:24px}.tk article{padding:28px 22px}.tk strong{font-size:70px}.cm>img{height:600px}.in,.cm,.pq{gap:40px}}
+@media(max-width:860px){.medio h1{font-size:min(80px,19.5vw)}.fx .fr{font-size:30px}.tc{grid-template-columns:1fr;gap:26px}.dez{grid-template-columns:repeat(5,1fr);max-width:480px;margin:auto}.fl.q{grid-template-columns:1fr 1fr}.fl.t{grid-template-columns:repeat(3,1fr)}.ml li{font-size:21px}.tk strong{font-size:84px}.cm>img{height:360px}footer{padding-bottom:110px}.pd-chat{bottom:80px!important}}
+@media(min-width:621px) and (max-width:860px){.ml li{font-size:32px}.in img,.cm>img{height:440px}}
+</style>
 </head>
 <body>
-
-<header>
-  <div class="wrap nav">
-    <a href="index.html"><img decoding="async" class="logo" src="assets/logo.png" alt="Paulistânia Desvairada"></a>
-    <nav class="navlinks">
-      <a href="experiencias.html">Experiências</a>
-      <a href="agenda.html">Agenda</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="contato.html">Contato</a>
-    </nav>
-    <a class="nav-cta" href="#comprar">Garantir meu lugar</a>
-  </div>
-</header>
-
+<header><div class="w"><a class="logo" href="index.html"><img src="assets/home/logo.png" width="88" height="88" alt="Paulistânia Desvairada"></a>
+<nav class="menu" id="menu" aria-label="Principal"><a href="agenda.html">Agenda</a><a href="experiencias.html">Experiências</a><a href="empresas.html">Empresas</a><a href="sobre.html">Sobre</a><a href="na-midia.html">Na mídia</a></nav>
+<a class="bt" href="#comprar">Reservar</a><button class="mb" id="abrirMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button></div></header>
 <main>
-  <div class="wrap hero">
-    <div>
-      <div class="eyebrow">O Banquete</div>
-      <h1>Amizade em 2027</h1>
-      <p class="lead">Entre o curtir e o cuidar.</p>
-      <p class="intro"><strong>Quinhentos contatos no celular e ninguém para quem ligar às 3h da manhã. Exagero?</strong></p>
-      <p class="intro">Nesta edição de <strong>O Banquete</strong>, pessoas diversas dividem uma mesa para conversar sobre amizade hoje, entre o grupo do WhatsApp que apita o dia inteiro e o amigo da faculdade que só aparece em meme no Instagram.</p>
-      <p class="intro">A conversa por mensagem dá a sensação de que estamos perto. A gente responde, manda um áudio e acha que está tudo em dia. Faz quanto tempo que você não encontra essas pessoas?</p>
-      <p class="intro">E tem a questão do esforço. Manter uma amizade toma tempo, e anda todo mundo ocupado consigo mesmo. Isso tem a ver com uma vida organizada pelo trabalho e pela concorrência, ou é desculpa nossa?</p>
-
-      <div class="meta">
-        <span class="pill">9 MARÇO 2027 · 19H</span>
-        <span class="pill">SOUSAS · CAMPINAS</span>
-        <span class="pill">COMIDA E CONVERSA</span>
-        <span class="pill">20 LUGARES</span>
-      </div>
-      <div class="price">Bilhete Consciente · R$ 90 · R$ 120 · R$ 180</div>
-      <a class="btn" href="#comprar">Escolher meu bilhete</a>
-      <div class="notice"><strong>Os petiscos vão estar à mesa. E os celulares?</strong></div>
-    </div>
-
-    <div class="hero-media">
-      <img fetchpriority="high" decoding="async" src="assets/banquete-amizade-mesa-longa.jpg" alt="Mesa longa à luz de velas em uma edição de O Banquete, com participantes conversando">
-    </div>
-  </div>
-
-  <section>
-    <div class="wrap">
-      <div class="section-kicker">Em poucos segundos</div>
-      <h2>O que você vai encontrar</h2>
-      <div class="grid4">
-        <article class="card">
-          <h3>Uma pergunta para a noite</h3>
-          <p>Conversamos com muita gente todos os dias e encontramos pouca. O que isso está fazendo com as nossas amizades?</p>
-        </article>
-        <article class="card">
-          <h3>Ideias para provocar</h3>
-          <p>A mediação traz algumas ideias de quem estuda o assunto para abrir o debate. Ninguém precisa ter lido nada antes.</p>
-        </article>
-        <article class="card">
-          <h3>Comida para dividir</h3>
-          <p>As travessas ficam no centro e cada pessoa serve quem está ao lado. O pão vem inteiro e é partido à mão.</p>
-        </article>
-        <article class="card">
-          <h3>Gente de vários lados</h3>
-          <p>Quem faz a conversa são as pessoas sentadas à mesa, de áreas e pontos de vista diferentes. Cada um traz a sua experiência de amizade.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap story">
-      <div class="story-copy">
-        <div class="section-kicker">Por que O Banquete?</div>
-        <h2>Uma mesa em torno de uma pergunta</h2>
-        <p><strong>O Banquete</strong> é uma conversa sobre um tema do momento, feita à mesa, do jeito que faziam as escolas filosóficas gregas.</p>
-        <p>Em cada edição escolhemos uma questão. A mediação abre o assunto e o grupo conversa enquanto come. Cada um fala o quanto quiser, e quem prefere ouvir também é bem-vindo.</p>
-        <p>O que deixa o debate bom é a mistura de quem está à mesa. Gente de profissões, idades e opiniões diferentes, que muitas vezes nunca se encontraria em outro lugar.</p>
-        <p>Na edição de março de 2026, o tema foi o pecado. Agora a conversa vai para um assunto mais perto de cada um.</p>
-        <p class="pull"><em>Quem foi a última pessoa que você visitou sem avisar?</em></p>
-      </div>
-      <div class="story-images">
-        <img loading="lazy" decoding="async" src="assets/banquete-edicao-grupo.jpg" alt="Participantes conversando em uma edição anterior de O Banquete">
-        <img loading="lazy" decoding="async" src="assets/banquete-edicao-mesa-grande.jpg" alt="Mesa coletiva de O Banquete com petiscos, vinho e livros">
-        <img loading="lazy" decoding="async" src="assets/banquete-amizade-conversa.jpg" alt="Amigos conversando à mesa no salão do Tio Dinho">
-        <img loading="lazy" decoding="async" src="assets/banquete-amizade-janela.jpg" alt="Pessoas à mesa vistas através da vitrine do restaurante">
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="section-kicker">O debate</div>
-      <h2>Sempre disponíveis, pouco presentes</h2>
-      <div class="story">
-        <div class="story-copy">
-          <p>O grupo da família apita desde cedo. O colega do antigo trabalho manda um meme por semana. A gente responde com uma figurinha e sente que está tudo bem.</p>
-          <p>A psicóloga americana <strong>Sherry Turkle</strong> estuda isso há anos. Para ela, a mensagem dá a sensação de contato sem o risco do encontro, porque dá para apagar, reescrever e responder só quando for conveniente.</p>
-          <p>Também tem o tempo. Trabalhamos mais, nos cobramos mais, e a amizade fica para depois porque “não entrega resultado”. A culpa é desse jeito de viver, ou essa explicação serve para a gente se isentar?</p>
-          <p>Ou talvez a falta de tempo explique só uma parte. A gente deixa de cultivar uma amizade porque não sabe organizar a própria agenda, ou porque aquela pessoa não era tão importante assim?</p>
-          <p class="pull"><em>Você conversa todo dia com alguém que não vê há anos. Isso é amizade ou lembrança de uma amizade?</em></p>
-        </div>
-        <div class="story-images stack">
-          <img loading="lazy" decoding="async" src="assets/banquete-amizade-mesa-noite.jpg" alt="Participantes conversando ao redor de uma mesa coletiva iluminada à noite">
-          <img loading="lazy" decoding="async" src="assets/banquete-edicao-conversa.jpg" alt="Participantes conversando em volta da mesa, com pão e travessas de partilha">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="quote-band">
-    <div class="wrap">
-      <blockquote><strong>Companheiro vem do latim <em>cum panis</em>,</strong> a pessoa com quem se divide o pão.</blockquote>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap story">
-      <div class="story-copy">
-        <div class="section-kicker">Na mesa</div>
-        <h2>O que vai para a mesa</h2>
-        <p>Os petiscos chegam em travessas de partilha, e cada pessoa serve quem está ao lado. O pão vem inteiro e é partido à mão.</p>
-        <p><strong>Epicuro</strong>, que reunia os amigos num jardim nos arredores de Atenas, dizia que, de tudo o que a sabedoria oferece para uma vida feliz, o maior bem é a amizade.</p>
-        <p>Um dos pratos leva horas de cozimento lento ou de fermentação. Ele entra na conversa sobre o tempo que a gente dedica (ou deixa de dedicar) aos amigos.</p>
-        <p>Antes do brinde final, cada participante escreve à mão um bilhete para um amigo que não está ali.</p>
-        <p class="pull"><em>O bilhete vai dobrado no bolso, para ser entregue pessoalmente.</em></p>
-      </div>
-      <div>
-        <img loading="lazy" decoding="async" src="assets/banquete-edicao-epicuro.jpg" alt="Livro de Epicuro sobre a mesa posta de O Banquete" style="width:100%;height:auto;max-height:650px;object-fit:contain;background:#efeae2">
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="section-kicker">Edições anteriores</div>
-      <h2>Outras noites à mesa</h2>
-      <div class="gallery">
-        <img loading="lazy" decoding="async" src="assets/banquete-edicao-petiscos.jpg" alt="Petiscos de partilha e livro sobre a toalha vermelha">
-        <img loading="lazy" decoding="async" src="assets/banquete-edicao-pao-de-queijo.jpg" alt="Pães de queijo, geleia e livros na mesa de O Banquete">
-        <img loading="lazy" decoding="async" src="assets/banquete-edicao-erasmo.jpg" alt="Livro Elogio da Loucura, de Erasmo, sobre a mesa">
-        <img loading="lazy" decoding="async" src="assets/banquete-amizade-cesta.jpg" alt="Cesta de frutas e pimentões sobre a mesa, ao lado de um livro">
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="section-kicker">Como funciona</div>
-      <h2>A noite em cinco movimentos</h2>
-      <div class="timeline">
-        <div class="step"><strong>01 · Chegar</strong><span>As pessoas se apresentam e encontram seus lugares à mesa.</span></div>
-        <div class="step"><strong>02 · Partir o pão</strong><span>A mesa abre com o pão partido à mão e as primeiras travessas.</span></div>
-        <div class="step"><strong>03 · Abrir a questão</strong><span>A mediação apresenta o tema e algumas ideias para começar a conversa.</span></div>
-        <div class="step"><strong>04 · Conversar</strong><span>O grupo fala sobre presença, esforço e o que mudou nas amizades. Discordar faz parte.</span></div>
-        <div class="step"><strong>05 · Escrever</strong><span>No brinde final, cada pessoa escreve um bilhete à mão para um amigo ausente.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap fit">
-      <div>
-        <div class="section-kicker">Para quem é</div>
-        <h2>Essa experiência é para você se...</h2>
-        <ul>
-          <li>conversa com muita gente pelo celular e encontra pouca;</li>
-          <li>tem um amigo com quem fala todo dia no WhatsApp e não vê há anos;</li>
-          <li>gosta de filosofia e prefere conversar a assistir palestra;</li>
-          <li>quer discutir como o trabalho e a pressa mudaram suas relações;</li>
-          <li>gosta de comer com a travessa no meio da mesa;</li>
-          <li>quer conhecer gente de outras áreas e com outras ideias;</li>
-          <li>ou quer juntar os amigos para uma noite à mesa, ou fazer amigos novos.</li>
-        </ul>
-      </div>
-      <aside class="info-box">
-        <h3>Dá para vir sem ter lido nenhum filósofo.</h3>
-        <p>As ideias aparecem em linguagem simples, no meio da conversa. O que mais conta é o que você vive com seus amigos.</p>
-        <p>Dá para vir sozinho e sair conhecendo gente nova. Também é uma boa ocasião para reunir aqueles amigos com quem o encontro vive ficando para depois.</p>
-      </aside>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap producer">
-      <img loading="lazy" decoding="async" src="assets/banquete-thiago-basile.jpg" alt="Thiago Basile, chef da Paulistânia Desvairada, de avental no Restaurante Tio Dinho">
-      <div>
-        <div class="section-kicker">Quem conduz a experiência</div>
-        <h3>Thiago Basile, da Paulistânia Desvairada</h3>
-        <p>Thiago é chef da Paulistânia Desvairada e mediador de <strong>O Banquete</strong>. Ele prepara os petiscos da noite e conduz a conversa.</p>
-        <p>Thiago é <strong>doutor em Letras pela USP</strong>, com tese sobre o <strong><em>Decameron</em>, de Boccaccio</strong>. <strong>Epicuro</strong> e <strong>Mikhail Bakhtin</strong> estão entre os autores que fundamentam a tese.</p>
-        <p>Na mediação, apresenta a questão, puxa as perguntas e cuida para que todo mundo tenha vez de falar.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="comprar">
-    <div class="wrap">
-      <div class="section-kicker">Bilhete Consciente</div>
-      <h2>Você escolhe quanto pagar</h2>
-      <p style="font-size:18px;line-height:1.6;max-width:850px;margin-bottom:28px">A experiência é a mesma para todos. Você escolhe o valor de acordo com sua realidade e com o quanto deseja apoiar a continuidade do projeto.</p>
-
-      <div class="tickets">
-        <article class="ticket minimo">
-          <h3>Mínimo</h3>
-          <div class="ticket-price">R$ 90</div>
-          <p>Garante sua participação e cobre o básico necessário para realizar a experiência.</p>
-          <a class="btn" href="checkout.html?experiencia=Amizade%20em%202027&categoria=O%20Banquete&data=09/03/2027&bilhete=Bilhete%20Consciente&valor=90">Escolher R$ 90</a>
-        </article>
-
-        <article class="ticket moderado">
-          <h3>Moderado</h3>
-          <div class="ticket-price">R$ 120</div>
-          <p>Um valor mais equilibrado, que ajuda a sustentar a continuidade do projeto e das próximas experiências.</p>
-          <a class="btn" href="checkout.html?experiencia=Amizade%20em%202027&categoria=O%20Banquete&data=09/03/2027&bilhete=Bilhete%20Consciente&valor=120">Escolher R$ 120</a>
-        </article>
-
-        <article class="ticket incentivo">
-          <h3>Incentivo</h3>
-          <div class="ticket-price">R$ 180</div>
-          <p>Para quem pode e deseja apoiar ainda mais a realização de novos banquetes e experiências.</p>
-          <a class="btn" href="checkout.html?experiencia=Amizade%20em%202027&categoria=O%20Banquete&data=09/03/2027&bilhete=Bilhete%20Consciente&valor=180">Escolher R$ 180</a>
-        </article>
-      </div>
-
-      <p class="buy-note"><strong>Terça, 9 de março de 2027, das 19h às 21h30</strong> · Paulistânia Desvairada / Restaurante Tio Dinho · Rua João Leone, 51 · Sousas · Campinas · 20 lugares.</p>
-    </div>
-  </section>
-
-  <section class="faq">
-    <div class="wrap">
-      <div class="section-kicker">Dúvidas rápidas</div>
-      <h2>Antes de comprar</h2>
-      <details><summary>Preciso entender de filosofia?</summary><p>Não. As ideias aparecem em linguagem simples durante a conversa, e o que conta é a sua experiência com o tema.</p></details>
-      <details><summary>Vou ter que falar?</summary><p>Só se quiser. Dá para acompanhar a noite inteira só ouvindo.</p></details>
-      <details><summary>A comida está incluída?</summary><p>Sim. Os petiscos de partilha servidos durante a noite fazem parte da experiência.</p></details>
-      <details><summary>Posso levar meus amigos?</summary><p>Pode, e é uma boa ocasião para isso. São 20 lugares, então vale combinar com eles e reservar juntos.</p></details>
-      <details><summary>Posso ir sozinho?</summary><p>Sim. A mesa é coletiva e favorece a conversa entre quem chega sem conhecer ninguém.</p></details>
-      <details><summary>Posso levar minha própria bebida?</summary><p>Sim. Também vendemos bebidas no local. Se preferir trazer a sua, cobramos <strong>taxa de rolha de R$ 25 por garrafa</strong>.</p></details>
-    </div>
-  </section>
+<section class="hero verde"><div class="w"><div class="pl"><b>O Banquete</b></div><h1>Amizade<br>em 2027</h1><p>Entre o curtir e o cuidar.</p><a class="bt" href="#comprar">Escolher meu bilhete</a></div>
+<svg viewBox="0 0 810 690" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mesa longa à luz de velas, pães de queijo e pessoas conversando">
+<polygon points="135,0 270,172.5 135,345 0,172.5" fill="#f7b52c"/><polygon points="135,0 270,172.5 135,345" opacity=".09"/>
+<polygon points="270,-172.5 405,0 270,172.5 135,0" fill="#f04b23"/><polygon points="270,-172.5 405,0 270,172.5" opacity=".09"/>
+<polygon points="540,-172.5 675,0 540,172.5 405,0" fill="#fbf7ee"/><polygon points="540,-172.5 675,0 540,172.5" opacity=".09"/>
+<polygon points="810,-172.5 945,0 810,172.5 675,0" fill="#174a6b"/><polygon points="810,-172.5 945,0 810,172.5" opacity=".09"/>
+<polygon points="0,172.5 135,345 0,517.5 -135,345" fill="#f04b23"/><polygon points="0,172.5 135,345 0,517.5" opacity=".09"/>
+<polygon points="135,345 270,517.5 135,690 0,517.5" fill="#161616"/><polygon points="135,345 270,517.5 135,690" opacity=".09"/>
+<polygon points="270,517.5 405,690 270,862.5 135,690" fill="#f7b52c"/><polygon points="270,517.5 405,690 270,862.5" opacity=".09"/>
+<polygon points="540,517.5 675,690 540,862.5 405,690" fill="#fbf7ee"/><polygon points="540,517.5 675,690 540,862.5" opacity=".09"/>
+<polygon points="810,517.5 945,690 810,862.5 675,690" fill="#f04b23"/><polygon points="810,517.5 945,690 810,862.5" opacity=".09"/>
+<polygon points="810,172.5 945,345 810,517.5 675,345" fill="#174a6b"/><polygon points="810,172.5 945,345 810,517.5" opacity=".09"/>
+<clipPath id="los0"><polygon points="405,0 675,345 405,690 135,345"/></clipPath><image href="assets/home/exp-banquete-amizade-mesa-longa.webp" x="135" y="0" width="540" height="690" preserveAspectRatio="xMidYMid slice" clip-path="url(#los0)"/>
+<clipPath id="los1"><polygon points="675,0 810,172.5 675,345 540,172.5"/></clipPath><image href="assets/home/exp-banquete-edicao-pao-de-queijo.webp" x="540" y="0" width="270" height="345" preserveAspectRatio="xMidYMid slice" clip-path="url(#los1)"/>
+<clipPath id="los2"><polygon points="675,345 810,517.5 675,690 540,517.5"/></clipPath><image href="assets/home/exp-banquete-edicao-conversa.webp" x="540" y="345" width="270" height="345" preserveAspectRatio="xMidYMid slice" clip-path="url(#los2)"/>
+</svg></section>
+<section class="ft4" aria-label="Informações"><div class="w"><div><b>9 mar 2027</b><span>terça-feira, 19h às 21h30</span></div><div><b>Tio Dinho</b><span>Rua João Leone, 51, Sousas</span></div><div><b>20 lugares</b><span>petiscos e conversa</span></div><div><b>R$ 90 a 180</b><span>bilhete consciente</span></div><a class="bt" href="#comprar">Reservar lugar</a></div></section>
+<section class=" sec"><div class="w in"><div><h2>Uma mesa em torno de uma pergunta</h2><p>Quinhentos contatos no celular e ninguém para quem ligar às 3h da manhã. Exagero?</p><p>Nesta edição de O Banquete, pessoas diversas dividem uma mesa para conversar sobre amizade hoje, entre o grupo do WhatsApp que apita o dia inteiro e o amigo da faculdade que só aparece em meme no Instagram.</p><p>É uma conversa sobre um tema do momento, feita à mesa, do jeito que faziam as escolas filosóficas gregas. A mediação abre o assunto, cada um fala o quanto quiser, e quem prefere ouvir também é bem-vindo.</p></div><img loading="lazy" decoding="async" src="assets/home/exp-banquete-edicao-grupo.webp" alt="Participantes conversando em uma edição anterior de O Banquete" style="object-position:50% 50%"></div></section>
+<section class="fx laranja sec"><div class="w"><div class="hd"><h2>Sempre disponíveis,<br>pouco presentes</h2></div>
+<div class="tc"><p>A psicóloga americana <strong>Sherry Turkle</strong> estuda isso há anos. Para ela, a mensagem dá a sensação de contato sem o risco do encontro, porque dá para apagar, reescrever e responder só quando for conveniente.</p><p>Trabalhamos mais, nos cobramos mais, e a amizade fica para depois porque “não entrega resultado”. A culpa é desse jeito de viver, ou essa explicação serve para a gente se isentar?</p><p>A gente deixa de cultivar uma amizade porque não sabe organizar a própria agenda, ou porque aquela pessoa não era tão importante assim?</p></div>
+<p class="fr">Quem foi a última pessoa que você visitou sem avisar?</p></div></section>
+<section class="sec"><div class="w cm"><img loading="lazy" decoding="async" src="assets/home/exp-banquete-amizade-mesa-noite.webp" alt="Participantes ao redor de uma mesa coletiva à noite" style="object-position:50% 70%"><div><h2>A noite em cinco movimentos</h2><ol><li><h3>Chegar</h3><p>As pessoas se apresentam e encontram seus lugares à mesa.</p></li>
+<li><h3>Partir o pão</h3><p>A mesa abre com o pão partido à mão e as primeiras travessas.</p></li>
+<li><h3>Abrir a questão</h3><p>A mediação apresenta o tema e algumas ideias para começar a conversa.</p></li>
+<li><h3>Conversar</h3><p>O grupo fala sobre presença, esforço e o que mudou nas amizades. Discordar faz parte.</p></li>
+<li><h3>Escrever</h3><p>No brinde final, cada pessoa escreve um bilhete à mão para um amigo ausente.</p></li>
+</ol></div></div></section>
+<section class="gu sec"><div class="w in"><img loading="lazy" decoding="async" src="assets/home/exp-banquete-edicao-epicuro.webp" alt="Livro de Epicuro sobre a mesa posta de O Banquete" style="object-position:50% 75%"><div><h2>Companheiro é com quem se divide o pão</h2><p>A palavra vem do latim <em>cum panis</em>. Os petiscos chegam em travessas de partilha, e cada pessoa serve quem está ao lado.</p><p><strong>Epicuro</strong>, que reunia os amigos num jardim nos arredores de Atenas, dizia que, de tudo o que a sabedoria oferece para uma vida feliz, o maior bem é a amizade.</p><p>Um dos pratos leva horas de cozimento lento ou de fermentação e entra na conversa sobre o tempo que a gente dedica aos amigos. O bilhete escrito no brinde vai dobrado no bolso, para ser entregue pessoalmente.</p></div></div></section>
+<section class=" sec"><div class="w in"><div><h2>Quem conduz: Thiago Basile</h2><p>Thiago é chef da Paulistânia Desvairada e mediador de O Banquete. Ele prepara os petiscos da noite e conduz a conversa.</p><p>É doutor em Letras pela USP, com tese sobre o <em>Decameron</em>, de Boccaccio. Epicuro e Mikhail Bakhtin estão entre os autores que a fundamentam. Na mediação, puxa as perguntas e cuida para que todo mundo tenha vez de falar.</p></div><img loading="lazy" decoding="async" src="assets/home/exp-banquete-thiago-basile.webp" alt="Thiago Basile, de avental, no Restaurante Tio Dinho" style="object-position:60% 30%"></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><div class="hd"><h2>Outras noites à mesa</h2><p>Na edição de março de 2026, o tema foi o pecado.</p></div><div class="fl q" style="--n:4"><img loading="lazy" decoding="async" src="assets/home/exp-banquete-edicao-petiscos.webp" alt="Petiscos de partilha e livro sobre a toalha vermelha" style="object-position:50% 50%"><img loading="lazy" decoding="async" src="assets/home/exp-banquete-edicao-mesa-grande.webp" alt="Mesa coletiva de O Banquete com petiscos, vinho e livros" style="object-position:50% 50%"><img loading="lazy" decoding="async" src="assets/home/exp-banquete-edicao-erasmo.webp" alt="Livro Elogio da Loucura, de Erasmo, sobre a mesa" style="object-position:50% 90%"><img loading="lazy" decoding="async" src="assets/home/exp-banquete-edicao-pao-de-queijo.webp" alt="Pães de queijo, geleia e livros na mesa" style="object-position:50% 50%"></div></div></section>
+<section class="sec" id="comprar"><div class="w"><div class="hd"><h2>Você escolhe<br>quanto pagar</h2><p style="max-width:480px">A experiência é a mesma para todos. Você escolhe o valor de acordo com sua realidade e com o quanto deseja apoiar a continuidade do projeto.</p></div>
+<div class="tk">
+<article class="o"><h3>Mínimo</h3><strong>R$ 90</strong><p>Garante sua participação e cobre o básico necessário para realizar a experiência.</p><a class="bt" href="checkout.html?experiencia=Amizade%20em%202027&amp;categoria=O%20Banquete&amp;data=09/03/2027&amp;bilhete=Bilhete%20Consciente&amp;valor=90">Escolher R$ 90</a></article>
+<article class="g"><h3>Moderado</h3><strong>R$ 120</strong><p>Um valor mais equilibrado, que ajuda a sustentar a continuidade do projeto e das próximas experiências.</p><a class="bt" href="checkout.html?experiencia=Amizade%20em%202027&amp;categoria=O%20Banquete&amp;data=09/03/2027&amp;bilhete=Bilhete%20Consciente&amp;valor=120">Escolher R$ 120</a></article>
+<article class="b"><h3>Incentivo</h3><strong>R$ 180</strong><p>Para quem pode e deseja apoiar ainda mais a realização de novos banquetes e experiências.</p><a class="bt" href="checkout.html?experiencia=Amizade%20em%202027&amp;categoria=O%20Banquete&amp;data=09/03/2027&amp;bilhete=Bilhete%20Consciente&amp;valor=180">Escolher R$ 180</a></article>
+</div><p class="no">Terça, 9 de março de 2027, das 19h às 21h30. Restaurante Tio Dinho, Rua João Leone, 51, Sousas, Campinas. 20 lugares.</p></div></section>
+<section class="sec" style="padding-top:0"><div class="w pq"><div><h2>É para você se…</h2><ul><li>conversa com muita gente pelo celular e encontra pouca;</li><li>tem um amigo com quem fala todo dia no WhatsApp e não vê há anos;</li><li>gosta de filosofia e prefere conversar a assistir palestra;</li><li>quer discutir como o trabalho e a pressa mudaram suas relações;</li><li>gosta de comer com a travessa no meio da mesa;</li><li>quer conhecer gente de outras áreas e com outras ideias;</li><li>ou quer juntar os amigos para uma noite à mesa, ou fazer amigos novos.</li></ul><p>Dá para vir sem ter lido nenhum filósofo, e dá para vir sozinho e sair conhecendo gente nova. Também é uma boa ocasião para reunir aqueles amigos com quem o encontro vive ficando para depois.</p></div>
+<div><h2>Antes de comprar</h2>
+<details open><summary>Preciso entender de filosofia?</summary><p>Não. As ideias aparecem em linguagem simples durante a conversa, e o que conta é a sua experiência com o tema.</p></details>
+<details><summary>Vou ter que falar?</summary><p>Só se quiser. Dá para acompanhar a noite inteira só ouvindo.</p></details>
+<details><summary>A comida está incluída?</summary><p>Sim. Os petiscos de partilha servidos durante a noite fazem parte da experiência.</p></details>
+<details><summary>Posso levar meus amigos?</summary><p>Pode, e é uma boa ocasião para isso. São 20 lugares, então vale combinar com eles e reservar juntos.</p></details>
+<details><summary>Posso ir sozinho?</summary><p>Sim. A mesa é coletiva e favorece a conversa entre quem chega sem conhecer ninguém.</p></details>
+<details><summary>Posso levar minha própria bebida?</summary><p>Sim. Também vendemos bebidas no local. Se preferir trazer a sua, cobramos <strong>taxa de rolha de R$ 25 por garrafa</strong>.</p></details>
+    </div></div></section>
+<section class="ox sec" id="outras"><div class="w"><div class="hd"><h2>Outras datas</h2><a class="lk" href="agenda.html">Ver a agenda</a></div><div class="md">
+<a href="oficina-comestivel-meles-nativos-12-novembro.html" data-date="2027-01-21"><img loading="lazy" decoding="async" src="assets/home/meles.webp" alt="Abelha nativa em uma flor"><small>21 jan, 19h</small><h3>Meles Nativos</h3><p>Oficina Comestível</p></a>
+<a href="cozinhando-juntos-massa-26-janeiro.html" data-date="2027-01-26"><img loading="lazy" decoding="async" src="assets/home/massa.webp" alt="Massa colorida no cilindro"><small>26 jan, 19h</small><h3>Massa</h3><p>Cozinhando Juntos</p></a>
+<a href="devorando-grandes-classicos-decameron-20-maio.html" data-date="2027-05-20"><img loading="lazy" decoding="async" src="assets/home/decameron.webp" alt="Livro Decameron entre frutas"><small>20 mai, 19h</small><h3>Boccaccio, a peste e o prazer</h3><p>Devorando os Grandes Clássicos</p></a>
+</div></div></section>
 </main>
-
-<footer>
-  <div class="wrap footerline">
-    <span>© 2026 Paulistânia Desvairada</span>
-    <span>paulistaniadesvairada@gmail.com</span>
-  </div>
-</footer>
-
-<div class="sticky-buy">
-  <strong>9 MAR · 19H · A PARTIR DE R$ 90</strong>
-  <a class="btn" href="#comprar">Escolher bilhete</a>
-</div>
+<footer id="contato"><div class="w"><div><div class="f">Paulistânia<br>Desvairada</div><p>© 2026</p></div>
+<div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jo%C3%A3o+Leone%2C+51%2C+Campinas%2C+SP" target="_blank" rel="noopener">Rua João Leone, 51<br>Sousas, Campinas</a><a href="/palestras/">Palestras de Thiago Villela Basile</a></div>
+<div><a href="https://wa.me/5511971799889" target="_blank" rel="noopener">WhatsApp (11) 97179-9889</a><a href="mailto:paulistaniadesvairada@gmail.com">paulistaniadesvairada<wbr>@gmail.com</a><a href="https://www.instagram.com/paulistaniadesvairada/" target="_blank" rel="noopener">@paulistaniadesvairada</a></div>
+<div><a href="perguntas-frequentes.html">Perguntas frequentes</a><a href="politica-de-compras.html">Política de compras</a><a href="contato.html">Contato</a></div></div></footer>
+<div class="sb"><b>9 mar, 19h<br>A partir de R$ 90</b><a class="bt" href="#comprar">Escolher bilhete</a></div>
+<script>
+(function(){
+  const $=id=>document.getElementById(id),menu=$('menu'),abrir=$('abrirMenu');
+  abrir.addEventListener('click',()=>{const on=menu.classList.toggle('open');abrir.setAttribute('aria-expanded',on);abrir.setAttribute('aria-label',on?'Fechar menu':'Abrir menu')});
+  // "Outras datas": esconde o que já passou (horário de Brasília).
+  const hoje=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Sao_Paulo'}),l=[...document.querySelectorAll('#outras [data-date]')];
+  l.forEach(e=>{e.hidden=e.dataset.date<hoje});$('outras').hidden=l.every(e=>e.hidden);
+})();
+</script>
 <script src="assets/experiencia-encerrada.js" data-data="2027-03-09"></script>
+<script src="assets/chatbot-data.js"></script><script src="assets/chatbot.js"></script>
 </body>
-<script src="assets/chatbot-data.js"></script><script src="assets/chatbot.js"></script></html>
+</html>

@@ -1,0 +1,55 @@
+/* Acesso entre Paulistânia, Tio Dinho e Palestras, ao lado do logo no cabeçalho.
+   Usado pelas três áreas. Ao mudar, subir o ?v= em todas as páginas. */
+.xw{display:flex;align-items:center;gap:18px;margin-right:auto}
+.xw .xs{display:flex;align-items:center;gap:14px;padding-left:18px;border-left:1px solid var(--xb)}
+.xw .xl{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;flex:none;text-decoration:none;white-space:nowrap}
+.xw .xl img{display:block;object-fit:contain}
+.xw .xtd img{width:58px;height:34px;clip-path:polygon(7% 0,93% 0,93% 6%,100% 12%,100% 88%,93% 94%,93% 100%,7% 100%,7% 94%,0 88%,0 12%,7% 6%)}
+.xw .xpd img{width:46px;height:46px;background:#fff;border-radius:50%;padding:3px;box-sizing:border-box}
+.xw .xpl span{display:block;border:2px solid currentColor;padding:8px 11px;line-height:1;text-transform:uppercase}
+.xw .xl:hover{opacity:.8}
+.xw .xl:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+/* Paulistânia */
+.xw-pd{--xb:#cfcfcf}
+.xw-pd .logo{margin:0;flex:none}
+.xw-pd .xpl{font:700 18px/1 BC,'Arial Narrow',sans-serif;color:#161616}
+@media(min-width:861px) and (max-width:1100px){header .xw-pd~.menu{gap:16px}header .xw-pd~.menu a{font-size:18px}.xw-pd{gap:12px}.xw-pd .xs{gap:10px;padding-left:12px}}
+@media(min-width:861px) and (max-width:960px){header .xw-pd~.menu{gap:12px}header .xw-pd~.menu a{font-size:16px}}
+
+/* Tio Dinho */
+.xw-td{--xb:#b9914366}
+.site-header .nav:has(.xw-td){grid-template-columns:auto 1fr auto}
+.xw-td .brand{flex:none}
+.xw-td .xpl{font-family:Antonio,sans-serif;font-size:.78rem;letter-spacing:.08em;color:#e4c792}
+.xw-td .xpl span{border:1px solid #b99143;padding:11px}
+.xw-td~.nav-actions{grid-column:3}
+@media(min-width:1201px) and (max-width:1500px){.site-header .xw-td~.menu{font-size:.78rem;gap:16px;letter-spacing:.06em}}
+@media(min-width:1201px) and (max-width:1360px){.site-header .xw-td~.menu{gap:13px;font-size:.76rem}.xw-td,.xw-td .xs{gap:9px}.xw-td .xs{padding-left:9px}.site-header .nav:has(.xw-td){gap:12px}}
+@media(min-width:1001px) and (max-width:1200px){
+.site-header .xw-td~.menu{display:none}
+.site-header .xw-td~.menu.open{display:flex;position:absolute;top:100%;left:0;right:0;background:#111;padding:24px;flex-direction:column;align-items:flex-start;border-top:1px solid #ffffff16}
+.site-header .xw-td~.nav-actions .mobile-toggle{display:block}}
+
+/* Palestras */
+.xw-pl{--xb:#ffffff40}
+.xw-pl>a:first-child{font:400 22px Antonio;text-transform:uppercase;white-space:nowrap}
+.xw-pl~nav a,.xw-pl~.bt{white-space:nowrap}
+@media(min-width:901px) and (max-width:1100px){header:has(.xw-pl){gap:16px}header .xw-pl~nav{gap:14px;font-size:15px}.xw-pl{gap:12px}.xw-pl .xs{gap:8px;padding-left:12px}header .xw-pl~.bt{padding:12px;font-size:15px}.xw-pl>a:first-child{font-size:19px}}
+
+/* Celular */
+@media(max-width:900px){.xw-pl>a:first-child{font-size:19px}}
+@media(max-width:860px){
+.xw{gap:8px}.xw .xs{gap:8px;padding-left:8px}
+.xw .xtd img{width:46px;height:27px}.xw .xpd img{width:40px;height:40px}
+header .w:has(.xw-pd){gap:8px}
+.xw-pd .logo img{width:58px;height:58px}
+.xw-pd .xpl{font-size:15px}.xw-pd .xpl span{padding:7px;border-width:1.5px}
+header .xw-pd~.bt{padding-left:11px;padding-right:11px;font-size:16px}}
+@media(max-width:480px){header .xw-pd~.bt{width:min-content;padding:9px 10px;font-size:15px;line-height:1.05;text-align:center}.xw-td~.nav-actions>.btn{padding:10px 9px;font-size:.72rem}}
+@media(max-width:380px){.xw-td .xpl{font-size:.7rem;letter-spacing:.04em}.xw-td .xpl span{padding:9px 7px}
+
+header .w:has(.xw-pd){width:calc(100% - 24px)}
+.xw-pd .xtd{min-width:40px}.xw-pd .xtd img{width:40px;height:23px}
+.xw-pd .xpl{font-size:14px}.xw-pd .xpl span{padding:6px 5px}
+.xw-pl>a:first-child{font-size:17px}}
